@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-28T19:05:16Z",
+  "generated": "2026-11-28T19:08:05Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -253,6 +253,12 @@
           "min_subtitld": "0.6.0",
           "changelog": "Kokoro now speaks through audio.cpp instead of PyTorch. The text is still turned into phonemes by misaki, exactly as before, so the 54 voices, the nine languages and the pronunciation are the same; the add-on is about half the size and carries no PyTorch. The model is now audio.cpp's copy of Kokoro 82M (212 MB), downloaded on the first line; the one earlier versions downloaded into the Hugging Face cache is not used any more and can be deleted.\n\n- A Haiku archive (x86-64) joins the Linux, macOS and Windows ones. On Haiku the add-on runs on HaikuPorts' Python 3.14, and Subtitld offers to install the Haiku packages it needs. Japanese there downloads a 24 MB dictionary on its first line.\n- The Linux archive now runs on glibc 2.28 and newer (AlmaLinux 8 and up).\n- The settings are Speed and CPU threads; the device setting went with PyTorch.\n\n\n\n## What's Changed\n* Speak with audio.cpp instead of PyTorch; on Haiku too by @jonata in https://github.com/Subtitld/addon-kokoro/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-kokoro/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-kokoro/compare/v26.11.2...v26.11.3",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.3/kokoro-26.11.3-haiku-x86_64.zip",
+              "size_bytes": 73049471,
+              "sha256": "0764d3a9dff529042db5f7e662dc602b656f82d12014b2e6d773104129971c61"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.3/kokoro-26.11.3-linux-x86_64.zip",
