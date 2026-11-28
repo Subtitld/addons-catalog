@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-28T10:40:35Z",
+  "generated": "2026-11-28T19:05:16Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -246,30 +246,30 @@
       "accelerators": [],
       "license": "Apache-2.0 (wrapper) + Apache-2.0 (Kokoro 82M weights)",
       "homepage": "https://github.com/Subtitld/addon-kokoro",
-      "latest_version": "26.11.2",
+      "latest_version": "26.11.3",
       "releases": [
         {
-          "version": "26.11.2",
+          "version": "26.11.3",
           "min_subtitld": "0.6.0",
-          "changelog": "Automated release for kokoro v26.11.2.",
+          "changelog": "Kokoro now speaks through audio.cpp instead of PyTorch. The text is still turned into phonemes by misaki, exactly as before, so the 54 voices, the nine languages and the pronunciation are the same; the add-on is about half the size and carries no PyTorch. The model is now audio.cpp's copy of Kokoro 82M (212 MB), downloaded on the first line; the one earlier versions downloaded into the Hugging Face cache is not used any more and can be deleted.\n\n- A Haiku archive (x86-64) joins the Linux, macOS and Windows ones. On Haiku the add-on runs on HaikuPorts' Python 3.14, and Subtitld offers to install the Haiku packages it needs. Japanese there downloads a 24 MB dictionary on its first line.\n- The Linux archive now runs on glibc 2.28 and newer (AlmaLinux 8 and up).\n- The settings are Speed and CPU threads; the device setting went with PyTorch.\n\n\n\n## What's Changed\n* Speak with audio.cpp instead of PyTorch; on Haiku too by @jonata in https://github.com/Subtitld/addon-kokoro/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-kokoro/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-kokoro/compare/v26.11.2...v26.11.3",
           "downloads": [
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.2/kokoro-26.11.2-linux-x86_64.zip",
-              "size_bytes": 522524581,
-              "sha256": "0a99cff8af66bab4e046f800a79e973823a35989e171a88a934bb3da7904dcf0"
+              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.3/kokoro-26.11.3-linux-x86_64.zip",
+              "size_bytes": 242006464,
+              "sha256": "bcdeb23891503ef4f2cba866b941202774087102bc206f7b463c3df9c53e12cb"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.2/kokoro-26.11.2-macos-universal.zip",
-              "size_bytes": 478865931,
-              "sha256": "7f50353b66b96b99d5bd99f4cbcbefb20a43d4e16754c2da787bdc7bca1e9121"
+              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.3/kokoro-26.11.3-macos-arm64.zip",
+              "size_bytes": 170673309,
+              "sha256": "b3bb74e95a5b5d6b7b61a3d266e48c8cafcc1504c18078823f719d0841667fc0"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.2/kokoro-26.11.2-windows-x86_64.zip",
-              "size_bytes": 367384716,
-              "sha256": "7dd165511e6ea87ecab85ceabf7fddc2df6a77a1f7c95dee4dd914d18d85b0db"
+              "url": "https://github.com/Subtitld/addon-kokoro/releases/download/v26.11.3/kokoro-26.11.3-windows-x86_64.zip",
+              "size_bytes": 190253928,
+              "sha256": "4ea04a43bca25fd733c265323eac08f78437a233da7b7b138ef16c457cd349d8"
             }
           ]
         }
