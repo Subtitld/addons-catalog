@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-28T19:53:06Z",
+  "generated": "2026-11-29T01:50:28Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -1523,30 +1523,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on); MIT and Apache-2.0 (KittenML runtime, reference encoder); BSD-3-Clause (LibTorch); KittenTTS 2 weights under the Stellon Labs Community License, downloaded by the user",
       "homepage": "https://github.com/Subtitld/addon-kittentts",
-      "latest_version": "26.10.1",
+      "latest_version": "26.11.1",
       "releases": [
         {
-          "version": "26.10.1",
+          "version": "26.11.1",
           "min_subtitld": "0.6.0",
-          "changelog": "Offline text-to-speech for Subtitld with KittenML's KittenTTS 2, in 16 languages (English, Spanish, French, German, Italian, Portuguese, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Turkish, Dutch, Polish and Indonesian), at 24 kHz.\n\n- **The speaker's own voice.** Cloned from the clip Subtitld cuts from the video, and spoken in another language too. With the subtitle text Subtitld sends with the clip, KittenTTS continues from it, which is closest to the speaker; \"Clone the timbre only\" leaves the words out.\n- **115 built-in voices.** 50 in English, 2 to 7 in each other language.\n- **About real time on a CPU.** A second of speech takes 1.1 to 1.5 seconds on an i7-13700T, with about 2.3 GB of memory. x86-64 needs AVX2, FMA and F16C; Apple Silicon works.\n- **Downloads on first use.** The model, 1.66 GB, from KittenML's repository on the first line; the reference encoder, 542 MB, from this repository's ref-encoder-1 prerelease, on the first cloned line. Both are pinned and checked by sha256.\n\n**The weights are not open source.** KittenTTS 2 is under the Stellon Labs Community License. Commercial use, dubbing for pay included, is free only below US$1,000,000 in annual revenue and in total funding, and requires registering with Stellon Labs. Use must also follow an Acceptable Use Policy that is not published, and the licence is revocable. The add-on ships none of KittenML's weights; read the licence before using it for paid work. Powered by KittenML.\n\nBuilt on KittenML's C++ runtime (kitten-tts-2-cpp) with LibTorch 2.14.1, patched to end a line whose model scores go non-finite, and with the CPU flash-attention path off (it produced such lines depending on the thread count). A line that falls into silence is retried with another seed, up to three times, and the silence around each line is trimmed.\n\nEach archive was installed in CI the way Subtitld installs add-ons, on Linux, macOS (Apple Silicon) and Windows, and spoke English, Portuguese and Chinese lines and a cross-lingual clone through the add-on protocol.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-kittentts/compare/ref-encoder-1...v26.10.1",
+          "changelog": "The add-on now runs KittenTTS 2 with audio.cpp, a native runtime, instead of KittenML's C++ runtime with LibTorch. The 115 voices and 16 languages are the same; the archive is about 17 MB instead of several hundred, and the model loads once instead of for every line.\n\n- The model is now one 2.2 GB file, downloaded on the first line; cloning needs nothing more. The 2.2 GB earlier versions downloaded (KittenML's files and the reference encoder) are removed once the new model has downloaded.\n- Cloning the speaker's voice now needs the subtitle text spoken in the clip, which Subtitld sends with it. The \"Clone the timbre only\" setting is gone.\n- A Haiku archive (x86-64) joins the Linux, macOS and Windows ones; on Haiku the add-on runs on HaikuPorts' Python 3.14.\n- The Linux archive now runs on glibc 2.28 and newer (AlmaLinux 8 and up).\n\n\n\n## What's Changed\n* Speak with audio.cpp instead of KittenML's runtime; on Haiku too by @jonata in https://github.com/Subtitld/addon-kittentts/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-kittentts/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-kittentts/compare/v26.10.1...v26.11.1",
           "downloads": [
             {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.11.1/kittentts-26.11.1-haiku-x86_64.zip",
+              "size_bytes": 9599565,
+              "sha256": "f92330f68ea81436fb6624541bbba3e26cc3e1382693857d2f48eea08fb0de2e"
+            },
+            {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.10.1/kittentts-26.10.1-linux-x86_64.zip",
-              "size_bytes": 136130858,
-              "sha256": "23d68e6fa4d15e18ee3a336327a19bc3918590938f3198e22b9a89f9deb29fcd"
+              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.11.1/kittentts-26.11.1-linux-x86_64.zip",
+              "size_bytes": 17525799,
+              "sha256": "4a95c76160c085a4b7e3097e7f8b14cf1cfb3a85edf765a3f7b94ca23d7193a4"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.10.1/kittentts-26.10.1-macos-arm64.zip",
-              "size_bytes": 109249025,
-              "sha256": "8c263924a6357e581fb0ea3ab4e3eeea3cb36f7b48258e01e63e03ea4e78a34f"
+              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.11.1/kittentts-26.11.1-macos-arm64.zip",
+              "size_bytes": 16808122,
+              "sha256": "173981bc0e7fe6282bbfbb79da04a93cfa6e64aa6272e54704b0b6e3d88008a5"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.10.1/kittentts-26.10.1-windows-x86_64.zip",
-              "size_bytes": 96407103,
-              "sha256": "ee05cab205f0f8a9574c46f99831459d452369413068fd79c7f2bfb9b4a9ff45"
+              "url": "https://github.com/Subtitld/addon-kittentts/releases/download/v26.11.1/kittentts-26.11.1-windows-x86_64.zip",
+              "size_bytes": 14092487,
+              "sha256": "e58ac615136e3b9a8094572485e5ec1b0cc538228ccdce711f1f9092f438888b"
             }
           ]
         }
