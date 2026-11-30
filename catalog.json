@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-30T22:22:16Z",
+  "generated": "2026-11-30T22:25:37Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3426,6 +3426,79 @@
               "url": "https://github.com/Subtitld/addon-libra-tts/releases/download/v26.11.2/libra-tts-26.11.2-windows-x86_64.zip",
               "size_bytes": 35271791,
               "sha256": "740b733d552725eb9431a3e1dc8f69af8ac65b9291299178390a9aca5aecf00e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qwen3-asr",
+      "display_name": "Qwen3-ASR & Fourier (offline, 30 languages)",
+      "summary": "Subtitles from speech, offline: Qwen3-ASR writes what is said in 30 languages and Qwen3 ForcedAligner times each word in 11 of them; for English, Oruk's Fourier can take its place (noncommercial use only). Also times the words of subtitles you already have. Each model downloads the first time it is needed: Qwen3-ASR 1.7B 2.5 GB or 0.6B 1.2 GB, Fourier 4.1 GB, the aligner 1.1 GB.",
+      "tasks": [
+        "asr.transcribe",
+        "asr.align"
+      ],
+      "languages": [
+        "zh",
+        "en",
+        "yue",
+        "ar",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "id",
+        "it",
+        "ko",
+        "ru",
+        "th",
+        "vi",
+        "ja",
+        "tr",
+        "hi",
+        "ms",
+        "nl",
+        "sv",
+        "da",
+        "fi",
+        "pl",
+        "cs",
+        "fil",
+        "fa",
+        "el",
+        "ro",
+        "hu",
+        "mk"
+      ],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "Apache-2.0 (add-on, audio.cpp, Qwen3-ASR, Qwen3 ForcedAligner); MIT (Silero VAD, ggml, cJSON, libyaml, utf8proc, llama.cpp tokenizer); CC BY-NC 4.0 (Fourier 2B, downloaded only if chosen)",
+      "homepage": "https://github.com/Subtitld/addon-qwen3-asr",
+      "latest_version": "26.11.1",
+      "releases": [
+        {
+          "version": "26.11.1",
+          "min_subtitld": "0.6.0",
+          "changelog": "The first release. Subtitles from speech, offline, on the CPU, with no PyTorch:\n\n- Qwen3-ASR 1.7B (2.5 GB, the default) or 0.6B (1.2 GB) writes what is said in 30 languages, and tells the language when none is given.\n- Oruk's Fourier 2B (4.1 GB), a fine-tune of Qwen3-ASR 1.7B, can take its place for English. It is under CC BY-NC 4.0: for noncommercial use only.\n- Qwen3 ForcedAligner 0.6B (1.1 GB) times each word in English, Chinese, Cantonese, French, German, Italian, Japanese, Korean, Portuguese, Russian and Spanish. Turn \"Time each word\" off to skip it.\n- Aligns subtitles you already have (\"Align to the audio\" in Subtitld 26.12).\n\nEach model downloads the first time it is needed. Linux (glibc 2.28 and newer), macOS (Apple Silicon) and Windows. On an Intel Core i7-13700T, a 12-minute film took 4 min 18 s with 1.7B and 2 min 21 s with 0.6B.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-qwen3-asr/commits/v26.11.1",
+          "downloads": [
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-linux-x86_64.zip",
+              "size_bytes": 18632054,
+              "sha256": "071434105001b3ef3c97940135801b66edb7e13a39814fc9568416894747f2d1"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-macos-arm64.zip",
+              "size_bytes": 17582347,
+              "sha256": "5d6cc34bedf9c7ed4a48a712b2366da422d16a24b62b6f5dab91f18284da9257"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-windows-x86_64.zip",
+              "size_bytes": 15202737,
+              "sha256": "876db194898d496209c93b887128c1080d3225cc431d9fff494948527b845ccd"
             }
           ]
         }
