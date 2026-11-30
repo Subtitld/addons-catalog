@@ -902,3 +902,20 @@ addons:
     compute: cpu
     languages: [ar, bn, de, en, es, fr, hi, id, it, ja, ko, pa, pt, ru, ur, zh]
     license: "Apache-2.0 (add-on, Libra TTS code and weights); MIT (pyopenjtalk) with Modified BSD (Open JTalk, HTS Engine, MeCab, the downloaded NAIST dictionary); the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+  - id: qwen3-asr
+    repo: addon-qwen3-asr
+    display_name: "Qwen3-ASR & Fourier (offline, 30 languages)"
+    # Qwen3-ASR 1.7B (default, 2.47 GB) or 0.6B (1.15 GB), Apache-2.0, 30
+    # languages with detection; or Oruk's Fourier 2B (English, CC BY-NC 4.0,
+    # 4.09 GB, Oruk's own checkpoint, decoder kept in 8 bits). Qwen3
+    # ForcedAligner 0.6B (1.14 GB) times words in 11 languages and serves
+    # asr.align. Silero VAD (in the zip) picks where the sound is cut into
+    # 10-20 s windows; every window is transcribed (VAD misses dialogue under
+    # music). audio.cpp 0.9.7 via its C API, no torch, ~19 MB zips. On an
+    # i7-13700T a 12-min film: 1.7B 4m18s (~5 GB), 0.6B 2m21s (~3.7 GB),
+    # 84% / 82% of the film's own subtitles' words.
+    summary: "Subtitles from speech, offline: Qwen3-ASR writes what is said in 30 languages and Qwen3 ForcedAligner times each word in 11 of them; for English, Oruk's Fourier can take its place (noncommercial use only). Also times the words of subtitles you already have. Each model downloads the first time it is needed: Qwen3-ASR 1.7B 2.5 GB or 0.6B 1.2 GB, Fourier 4.1 GB, the aligner 1.1 GB."
+    tasks: [asr.transcribe, asr.align]
+    compute: cpu
+    languages: [zh, en, yue, ar, de, fr, es, pt, id, it, ko, ru, th, vi, ja, tr, hi, ms, nl, sv, da, fi, pl, cs, fil, fa, el, ro, hu, mk]
+    license: "Apache-2.0 (add-on, audio.cpp, Qwen3-ASR, Qwen3 ForcedAligner); MIT (Silero VAD, ggml, cJSON, libyaml, utf8proc, llama.cpp tokenizer); CC BY-NC 4.0 (Fourier 2B, downloaded only if chosen)"
