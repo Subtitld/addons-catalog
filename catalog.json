@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-01T01:27:06Z",
+  "generated": "2026-12-01T01:29:28Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -202,6 +202,12 @@
           "min_subtitld": "0.6.0",
           "changelog": "The add-on now runs Qwen3-TTS 1.7B with audio.cpp, a native runtime, instead of PyTorch. The nine built-in voices, the ten languages and voice cloning are the same; the archive is about 17 MB instead of several gigabytes.\n\n- The models are now two files, downloaded when first needed: 2.8 GB for the built-in voices and 2.7 GB for cloning.\n- Cloning the speaker's voice uses the subtitle text spoken in the clip when Subtitld sends it; without it, only the timbre is cloned.\n- A Haiku archive (x86-64) joins the Linux, macOS and Windows ones; on Haiku the add-on runs on HaikuPorts' Python 3.14.\n- The Linux archive now runs on glibc 2.28 and newer (AlmaLinux 8 and up).\n- Versions now follow Subtitld's YY.MM.N scheme; this release follows 1.0.6.\n- Earlier versions kept their models in the shared Hugging Face cache (Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice and -Base). Other programs may use that cache, so the add-on leaves it alone; delete those folders by hand if nothing else needs them.\n\n\n\n## What's Changed\n* Run on audio.cpp instead of PyTorch, and on Haiku by @jonata in https://github.com/Subtitld/addon-qwen3-tts/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-qwen3-tts/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-qwen3-tts/compare/v1.0.6...v26.11.1",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-qwen3-tts/releases/download/v26.11.1/qwen3-tts-26.11.1-haiku-x86_64.zip",
+              "size_bytes": 9354306,
+              "sha256": "05e3b54151ea4e14ccf63c1ae3752350c87e62f6411aa1e9996551345d12d9dc"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-qwen3-tts/releases/download/v26.11.1/qwen3-tts-26.11.1-linux-x86_64.zip",
