@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-05T20:17:22Z",
+  "generated": "2026-12-05T20:26:51Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3499,30 +3499,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on, audio.cpp, Qwen3-ASR, Qwen3 ForcedAligner); MIT (Silero VAD, ggml, cJSON, libyaml, utf8proc, llama.cpp tokenizer); CC BY-NC 4.0 (Fourier 2B, downloaded only if chosen)",
       "homepage": "https://github.com/Subtitld/addon-qwen3-asr",
-      "latest_version": "26.11.1",
+      "latest_version": "26.12.1",
       "releases": [
         {
-          "version": "26.11.1",
+          "version": "26.12.1",
           "min_subtitld": "0.6.0",
-          "changelog": "The first release. Subtitles from speech, offline, on the CPU, with no PyTorch:\n\n- Qwen3-ASR 1.7B (2.5 GB, the default) or 0.6B (1.2 GB) writes what is said in 30 languages, and tells the language when none is given.\n- Oruk's Fourier 2B (4.1 GB), a fine-tune of Qwen3-ASR 1.7B, can take its place for English. It is under CC BY-NC 4.0: for noncommercial use only.\n- Qwen3 ForcedAligner 0.6B (1.1 GB) times each word in English, Chinese, Cantonese, French, German, Italian, Japanese, Korean, Portuguese, Russian and Spanish. Turn \"Time each word\" off to skip it.\n- Aligns subtitles you already have (\"Align to the audio\" in Subtitld 26.12).\n\nEach model downloads the first time it is needed. Linux (glibc 2.28 and newer), macOS (Apple Silicon) and Windows. On an Intel Core i7-13700T, a 12-minute film took 4 min 18 s with 1.7B and 2 min 21 s with 0.6B.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-qwen3-asr/commits/v26.11.1",
+          "changelog": "A Haiku archive (x86-64) joins the Linux, macOS and Windows ones. On Haiku the add-on runs on HaikuPorts' Python 3.14, and audio.cpp is built there with the patches it needs: the models are mapped rather than read whole into memory, and memory is reserved only as it is used.\n\nNothing changes on Linux, macOS or Windows.\n\n\n\n## What's Changed\n* Haiku: build audio.cpp there with the Haiku patches, and a Haiku archive by @jonata in https://github.com/Subtitld/addon-qwen3-asr/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-qwen3-asr/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-qwen3-asr/compare/v26.11.1...v26.12.1",
           "downloads": [
             {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.12.1/qwen3-asr-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 10708402,
+              "sha256": "f06286ede15ea3d8924996c3215489100fd789257d73e09ed8dcab76e0f3e18c"
+            },
+            {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-linux-x86_64.zip",
-              "size_bytes": 18632054,
-              "sha256": "071434105001b3ef3c97940135801b66edb7e13a39814fc9568416894747f2d1"
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.12.1/qwen3-asr-26.12.1-linux-x86_64.zip",
+              "size_bytes": 18632367,
+              "sha256": "a44414d3021de73f9eb093b88d025b17636341bfa1cf56e23902ee68982e5d58"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-macos-arm64.zip",
-              "size_bytes": 17582347,
-              "sha256": "5d6cc34bedf9c7ed4a48a712b2366da422d16a24b62b6f5dab91f18284da9257"
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.12.1/qwen3-asr-26.12.1-macos-arm64.zip",
+              "size_bytes": 17583117,
+              "sha256": "4cee721f3dfc9d3ac9a679007e1d7179467e4ea160106a3af106b7822a6ac052"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.11.1/qwen3-asr-26.11.1-windows-x86_64.zip",
-              "size_bytes": 15202737,
-              "sha256": "876db194898d496209c93b887128c1080d3225cc431d9fff494948527b845ccd"
+              "url": "https://github.com/Subtitld/addon-qwen3-asr/releases/download/v26.12.1/qwen3-asr-26.12.1-windows-x86_64.zip",
+              "size_bytes": 15206359,
+              "sha256": "1d17f18e13f1369c12af777f5bd7ccfe41d2f9338860e89261dc063bf844b9d0"
             }
           ]
         }
