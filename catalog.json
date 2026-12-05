@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-05T19:16:56Z",
+  "generated": "2026-12-05T19:54:59Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -1274,36 +1274,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on glue, Phonon engine); Phonon-2 weights CC-BY-4.0; LGPL libquadmath and libsndfile, sources attached to the release",
       "homepage": "https://github.com/Subtitld/addon-phonon2",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "0.6.0",
-          "changelog": "The add-on now runs Phonon-2 with audio.cpp, a native runtime, instead of fermion-research and PyTorch. Same model, English only; the Linux archive is 18 MB instead of 340 MB, and the add-on now comes for macOS (Apple Silicon), Windows and Haiku as well as Linux.\n\n- The model is now audio.cpp's conversion of Phonon-2 (1.2 GB, downloaded the first time it is needed) instead of Fermion Research's 164 MB compressed file, which only their own runtime reads. Once it is in place, the files 0.0.1 downloaded are removed.\n- Each word gets the model's own time, so subtitles start and end with the speech.\n- Progress shows while it transcribes, subtitles appear as they are finished, and Cancel stops it within seconds.\n- New setting: One cue per sentence (on). Off, a long sentence is split into subtitles of about two lines or 7 seconds.\n- The Models folder setting is gone: the model goes into Subtitld's model cache, like the other add-ons'.\n- Hotwords stay: names and terms to favour, up to 25.\n- About 3.4 GB of memory at its peak. On an Intel Core i7-13700T, a 12-minute film took under a minute.\n- The Linux archive runs on glibc 2.28 and newer (AlmaLinux 8 and up). On Haiku the add-on runs on HaikuPorts' Python 3.14.\n\n\n\n## What's Changed\n* Run Phonon-2 on audio.cpp instead of fermion-research and PyTorch by @jonata in https://github.com/Subtitld/addon-phonon2/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-phonon2/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-phonon2/compare/v0.0.1...v26.12.1",
+          "changelog": "26.12.1's Haiku archive was built without the patches audio.cpp needs on Haiku, so it read the whole model into memory instead of mapping it. 26.12.2 is built with them. Nothing changes on Linux, macOS or Windows.\n\n\n\n## What's Changed\n* Haiku: apply the audio.cpp patches, and refuse to build without them by @jonata in https://github.com/Subtitld/addon-phonon2/pull/2\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-phonon2/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
               "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.1/phonon2-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 10304069,
-              "sha256": "24da4d2e1317c8653c62234b7844874b5b70d347514aa5de5ddd4f9c092bf3e1"
+              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.2/phonon2-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 10303305,
+              "sha256": "15c5f1de66f0e629fb9ae0b4bcba5a107695cab2bf646f6afa57f585c38594a8"
             },
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.1/phonon2-26.12.1-linux-x86_64.zip",
-              "size_bytes": 18206288,
-              "sha256": "e7ac73126801af53c0608bf7da789e0833041da594e8e07506918227cc334a94"
+              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.2/phonon2-26.12.2-linux-x86_64.zip",
+              "size_bytes": 18203843,
+              "sha256": "876dde479259f21ee96015bc8e8c48ef727a71bba77c7ba82e2c65d657c40735"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.1/phonon2-26.12.1-macos-arm64.zip",
-              "size_bytes": 17341172,
-              "sha256": "20e756b5a74ce941e037c974a8d104f4c35d51d3daf77616740f4e776d9265ff"
+              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.2/phonon2-26.12.2-macos-arm64.zip",
+              "size_bytes": 17341757,
+              "sha256": "8c688851137cc24ba0a1157421ec2fc3059e319b09ef60ca0b367c2daea150c8"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.1/phonon2-26.12.1-windows-x86_64.zip",
-              "size_bytes": 14851580,
-              "sha256": "8bfe1cffc5123b6e91f7f76f230ad9d52ff920420803fe50cc0ad9dfd5f01b6d"
+              "url": "https://github.com/Subtitld/addon-phonon2/releases/download/v26.12.2/phonon2-26.12.2-windows-x86_64.zip",
+              "size_bytes": 14851859,
+              "sha256": "b4ccee41ef3a6960b41cde5c6fd847bd12bb21964c9d2c7ab73ab0ed146a7477"
             }
           ]
         }
