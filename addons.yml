@@ -358,17 +358,17 @@ addons:
 
   - id: realtimestt
     repo: addon-realtimestt
-    display_name: "RealtimeSTT (faster-whisper)"
-    # Recording-based STT for Record mode: the host streams mic audio and the
-    # add-on transcribes live via RealtimeSTT (faster-whisper + VAD). Serves
-    # both the batch asr.transcribe and the live asr.stream task. GPU-accel
-    # when available; the chosen whisper model downloads on first use.
-    summary: "Recording-based speech-to-text via RealtimeSTT (faster-whisper + VAD) for Record mode; also transcribes imported audio. GPU-accelerated when available."
+    display_name: "Live Whisper (faster-whisper)"
+    # Was "RealtimeSTT": since 26.12.1 the add-on streams on its own code over
+    # faster-whisper (CTranslate2) + Silero VAD, no RealtimeSTT, no PyTorch, and
+    # runs on Haiku too. The host streams mic audio for Record mode (asr.stream);
+    # imported audio uses asr.transcribe. The chosen model downloads on first use.
+    summary: "Offline speech-to-text with Whisper on faster-whisper, live while you record and for imported audio. No PyTorch."
     tasks: [asr.transcribe, asr.stream]
     compute: gpu_preferred
     accelerators: [cuda]
     languages: [en, en-us, pt, pt-br, es, fr, de, it, nl, ru, zh, ja, ko]
-    license: "MIT (wrapper + RealtimeSTT + faster-whisper); Whisper weights MIT"
+    license: "MIT (add-on, faster-whisper, CTranslate2, Silero VAD); Whisper weights MIT"
 
   - id: assemblyai
     repo: addon-assemblyai
