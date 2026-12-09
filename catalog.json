@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-09T23:42:43Z",
+  "generated": "2026-12-09T23:46:03Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -173,7 +173,7 @@
     {
       "id": "qwen3-tts",
       "display_name": "Qwen3-TTS (offline, 1.7B)",
-      "summary": "Multilingual neural TTS with 9 premium timbres + 3-second voice cloning. Heavy: ~3.5 GB model, 8+ GB RAM, CPU or CUDA.",
+      "summary": "Multilingual neural TTS in 10 languages: 9 premium built-in speakers, plus voice cloning from a 3-second clip. Run on the CPU by audio.cpp; each model, about 2.8 GB, downloads when first needed. Needs about 4 GB of memory.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -189,10 +189,8 @@
         "es",
         "it"
       ],
-      "compute": "gpu_preferred",
-      "accelerators": [
-        "cuda"
-      ],
+      "compute": "cpu",
+      "accelerators": [],
       "license": "Apache-2.0 (wrapper) + Apache-2.0 (Qwen3-TTS weights)",
       "homepage": "https://github.com/Subtitld/addon-qwen3-tts",
       "latest_version": "26.11.1",
@@ -233,7 +231,7 @@
     {
       "id": "kokoro",
       "display_name": "Kokoro 82M (offline, lightweight)",
-      "summary": "Lightweight offline neural TTS. ~80 MB model, sub-second per line on CPU, 54 preset voices across 9 languages. No voice cloning.",
+      "summary": "Lightweight Apache-2.0 neural TTS: 54 preset voices in 9 languages, a 212 MB model, fast on the CPU. No cloning.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -1220,7 +1218,7 @@
     {
       "id": "whistle",
       "display_name": "Whistle (offline)",
-      "summary": "Offline speech-to-text with the Whistle model: 16.9 MB bundled, CPU only, word timestamps. Transcribes English, German, French, Spanish, Italian, Dutch and Polish. Nothing downloads on first use.",
+      "summary": "Offline speech-to-text with the Whistle model, on the CPU: English, German, French, Spanish, Italian, Dutch and Polish. The 221 MB model downloads once, the first time it is needed.",
       "tasks": [
         "asr.transcribe"
       ],
@@ -1235,7 +1233,7 @@
       ],
       "compute": "cpu",
       "accelerators": [],
-      "license": "Apache-2.0 (add-on glue, Whistle weights and Needle engine)",
+      "license": "Apache-2.0 (add-on, Whistle weights, audio.cpp); MIT (Silero VAD, ggml, cJSON, libyaml)",
       "homepage": "https://github.com/Subtitld/addon-whistle",
       "latest_version": "26.12.1",
       "releases": [
@@ -1275,7 +1273,7 @@
     {
       "id": "phonon2",
       "display_name": "Phonon-2 (offline, English)",
-      "summary": "Offline English speech-to-text with Phonon-2 (Fermion Research): a 164 MB model that runs on the CPU, downloaded once on first use. English only; Linux for now, ~340 MB download.",
+      "summary": "Offline English speech-to-text with Phonon-2 from Fermion Research, on the CPU: subtitles with each word timed, and names and terms you list favoured. The model (1.2 GB) downloads once, the first time it is needed.",
       "tasks": [
         "asr.transcribe"
       ],
@@ -1284,7 +1282,7 @@
       ],
       "compute": "cpu",
       "accelerators": [],
-      "license": "Apache-2.0 (add-on glue, Phonon engine); Phonon-2 weights CC-BY-4.0; LGPL libquadmath and libsndfile, sources attached to the release",
+      "license": "Apache-2.0 (add-on, audio.cpp); CC-BY-4.0 (Phonon-2 weights); MIT (Silero VAD, ggml, cJSON, libyaml)",
       "homepage": "https://github.com/Subtitld/addon-phonon2",
       "latest_version": "26.12.2",
       "releases": [
@@ -1646,7 +1644,7 @@
     {
       "id": "ming",
       "display_name": "Ming-3.0-tts (offline, voice clone, 7 languages)",
-      "summary": "Neural TTS in Chinese, English, Japanese, Korean, German, French and Spanish, in the speaker's own voice cloned from the video, a built-in voice or a described voice, with emotion and speed settings. Heavy: 2.99 GB model downloaded on first use, about 5 GB of memory, several seconds per second of speech on a CPU.",
+      "summary": "Neural TTS in Chinese, English, Japanese, Korean, German, French and Spanish, in the speaker's own voice cloned from the video, a built-in voice or a described voice, with emotion and speed settings. On the CPU: the 1.74 GB model downloads on first use, about 2 GB of memory, several seconds per second of speech.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -1661,7 +1659,7 @@
       ],
       "compute": "cpu",
       "accelerators": [],
-      "license": "Apache-2.0 (add-on); MIT (Ming-3.0-tts code and 0.5B weights); the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "license": "Apache-2.0 (add-on, audio.cpp); MIT (Ming-3.0-tts code and weights, ggml, cJSON, libyaml)",
       "homepage": "https://github.com/Subtitld/addon-ming",
       "latest_version": "26.12.1",
       "releases": [
