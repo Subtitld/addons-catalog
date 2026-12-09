@@ -95,10 +95,9 @@ addons:
     # a `qwen3-clone` voice that switches the addon to the Base variant
     # for 3-second voice cloning. Single-active-model cache keeps RAM
     # ~4 GB instead of ~7 GB.
-    summary: "Multilingual neural TTS with 9 premium timbres + 3-second voice cloning. Heavy: ~3.5 GB model, 8+ GB RAM, CPU or CUDA."
+    summary: "Multilingual neural TTS in 10 languages: 9 premium built-in speakers, plus voice cloning from a 3-second clip. Run on the CPU by audio.cpp; each model, about 2.8 GB, downloads when first needed. Needs about 4 GB of memory."
     tasks: [tts.synthesize]
-    compute: gpu_preferred
-    accelerators: [cuda]
+    compute: cpu
     # 10 languages per the Qwen3-TTS-12Hz model card. Using BCP-47 short
     # tags (no -region) since Qwen doesn't differentiate dialect in the
     # voice list — the AddonsDialog's RFC 4647 prefix matcher will still
@@ -115,7 +114,7 @@ addons:
     # so it can't clone, but it makes up for it with breadth at a tiny
     # footprint. Good first install for users who just want a working
     # offline TTS with multiple language coverage.
-    summary: "Lightweight offline neural TTS. ~80 MB model, sub-second per line on CPU, 54 preset voices across 9 languages. No voice cloning."
+    summary: "Lightweight Apache-2.0 neural TTS: 54 preset voices in 9 languages, a 212 MB model, fast on the CPU. No cloning."
     tasks: [tts.synthesize]
     compute: cpu
     # Kokoro's pipeline lang_code is single-letter (a/b/j/z/e/f/h/i/p),
@@ -415,30 +414,30 @@ addons:
   - id: whistle
     repo: addon-whistle
     display_name: "Whistle (offline)"
-    # Offline speech-to-text with Cactus Compute's Whistle model, run by Needle's
-    # native engine. The model and the engine are bundled in the zip: nothing
-    # downloads on first use, and the add-on sends no telemetry. Seven languages
-    # only; the Whisper (offline) add-on covers the others.
-    summary: "Offline speech-to-text with the Whistle model: 16.9 MB bundled, CPU only, word timestamps. Transcribes English, German, French, Spanish, Italian, Dutch and Polish. Nothing downloads on first use."
+    # Offline speech-to-text with Cactus Compute's Whistle model, run by
+    # audio.cpp since 26.12.1 (before, Cactus's libneedle3, which ships only as
+    # prebuilt binaries for three systems). Linux, macOS, Windows and Haiku. The
+    # 221 MB GGUF downloads once, pinned and sha256-checked; word times are
+    # estimated over Silero VAD's speech, and the Keywords setting is gone.
+    # Seven languages only; the Whisper (offline) add-on covers the others.
+    summary: "Offline speech-to-text with the Whistle model, on the CPU: English, German, French, Spanish, Italian, Dutch and Polish. The 221 MB model downloads once, the first time it is needed."
     tasks: [asr.transcribe]
     compute: cpu
     languages: [en, de, fr, es, it, nl, pl]
-    license: "Apache-2.0 (add-on glue, Whistle weights and Needle engine)"
+    license: "Apache-2.0 (add-on, Whistle weights, audio.cpp); MIT (Silero VAD, ggml, cJSON, libyaml)"
   - id: phonon2
     repo: addon-phonon2
     display_name: "Phonon-2 (offline, English)"
-    # Offline English speech-to-text with Fermion Research's Phonon-2, run by the
-    # fermion-research CPU engine. The 164 MB model downloads once on first use
-    # into Subtitld's shared model cache, checked against a sha256 pinned in
-    # fermion-research. English only; Whisper (offline) covers the others. Linux
-    # only for now (glibc 2.28 and newer): the engine needs torch, so the zip is
-    # ~340 MB. The LGPL sources it ships (libquadmath, libsndfile) are attached
-    # to each release.
-    summary: "Offline English speech-to-text with Phonon-2 (Fermion Research): a 164 MB model that runs on the CPU, downloaded once on first use. English only; Linux for now, ~340 MB download."
+    # Offline English speech-to-text with Fermion Research's Phonon-2, run by
+    # audio.cpp since 26.12 (before, the torch-based fermion-research engine,
+    # Linux only). Linux, macOS, Windows and Haiku. The 1.2 GB GGUF downloads
+    # once, pinned and sha256-checked. English only; Whisper (offline) covers
+    # the others.
+    summary: "Offline English speech-to-text with Phonon-2 from Fermion Research, on the CPU: subtitles with each word timed, and names and terms you list favoured. The model (1.2 GB) downloads once, the first time it is needed."
     tasks: [asr.transcribe]
     compute: cpu
     languages: [en]
-    license: "Apache-2.0 (add-on glue, Phonon engine); Phonon-2 weights CC-BY-4.0; LGPL libquadmath and libsndfile, sources attached to the release"
+    license: "Apache-2.0 (add-on, audio.cpp); CC-BY-4.0 (Phonon-2 weights); MIT (Silero VAD, ggml, cJSON, libyaml)"
   - id: translate-offline
     repo: addon-translate-offline
     display_name: "Offline Translate (CTranslate2)"
@@ -541,20 +540,19 @@ addons:
   - id: ming
     repo: addon-ming
     display_name: "Ming-3.0-tts (offline, voice clone, 7 languages)"
-    # inclusionAI's Ming-3.0-tts-0.5B (Qwen2.5 LM + flow-matching head + audio
-    # VAE, 44.1 kHz), MIT code and weights, inference code vendored in the
-    # add-on with a fix for transformers 5. Clones the speaker from the clip
-    # Subtitld cuts from the video (continues from it with voice_ref_text);
-    # also 5 built-in voices and described voices (made once per speaker and
-    # cloned by every line), plus emotion/speed/pitch/volume settings. The
-    # 2.99 GB model downloads on first use, pinned and sha256-checked; about
-    # 5 GB of memory and 4-5 s per second of speech on a CPU (i7-13700T).
-    # CPU PyTorch build; MPS selectable but untested; no CUDA.
-    summary: "Neural TTS in Chinese, English, Japanese, Korean, German, French and Spanish, in the speaker's own voice cloned from the video, a built-in voice or a described voice, with emotion and speed settings. Heavy: 2.99 GB model downloaded on first use, about 5 GB of memory, several seconds per second of speech on a CPU."
+    # inclusionAI's Ming-3.0-tts-0.5B (44.1 kHz), MIT code and weights, run by
+    # audio.cpp since 26.12.1 (before, vendored PyTorch code). Linux, macOS,
+    # Windows and Haiku. Clones the speaker from the clip Subtitld cuts from
+    # the video (with or without its transcript); also 12 built-in voices and
+    # described voices (made once per speaker and cloned by every line), plus
+    # emotion/speed/pitch/volume settings. The 1.74 GB 8-bit GGUF downloads on
+    # first use, pinned and sha256-checked; about 2 GB of memory and 4-5 s per
+    # second of speech on a CPU (i7-13700T).
+    summary: "Neural TTS in Chinese, English, Japanese, Korean, German, French and Spanish, in the speaker's own voice cloned from the video, a built-in voice or a described voice, with emotion and speed settings. On the CPU: the 1.74 GB model downloads on first use, about 2 GB of memory, several seconds per second of speech."
     tasks: [tts.synthesize]
     compute: cpu
     languages: [zh, en, ja, ko, de, fr, es]
-    license: "Apache-2.0 (add-on); MIT (Ming-3.0-tts code and 0.5B weights); the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    license: "Apache-2.0 (add-on, audio.cpp); MIT (Ming-3.0-tts code and weights, ggml, cJSON, libyaml)"
   - id: chatterbox
     repo: addon-chatterbox
     display_name: "Chatterbox (offline, voice clone, 20 languages)"
