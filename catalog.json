@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-08T23:09:43Z",
+  "generated": "2026-12-09T05:22:09Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -971,7 +971,7 @@
         {
           "version": "26.12.1",
           "min_subtitld": "0.6.0",
-          "changelog": "## What's Changed\n* Live Whisper on faster-whisper alone: no RealtimeSTT, no PyTorch, and on Haiku by @jonata in https://github.com/Subtitld/addon-realtimestt/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-realtimestt/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-realtimestt/compare/v0.1.2...v26.12.1",
+          "changelog": "Formerly \"RealtimeSTT\". The add-on no longer uses the RealtimeSTT library or\nPyTorch: it streams on faster-whisper (CTranslate2) with Silero VAD, in its own\ncode.\n\n- Live captions while you record, and transcription of a whole file, with the\n  same Whisper models (tiny to large-v3, English-only .en variants).\n- Much smaller: about 250 MB instead of several GB, no PyTorch.\n- New: Haiku. On Haiku the models run in float32 (int8 is 4–5x slower there).\n- Models are downloaded by the add-on itself, checked against pinned\n  checksums, and kept in Subtitld's models folder. Models from the old\n  RealtimeSTT add-on are not reused; they download again on first use.",
           "downloads": [
             {
               "platform": "haiku",
