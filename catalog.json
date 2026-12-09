@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-09T10:57:21Z",
+  "generated": "2026-12-09T23:35:51Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -1237,30 +1237,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on glue, Whistle weights and Needle engine)",
       "homepage": "https://github.com/Subtitld/addon-whistle",
-      "latest_version": "26.10.1",
+      "latest_version": "26.12.1",
       "releases": [
         {
-          "version": "26.10.1",
+          "version": "26.12.1",
           "min_subtitld": "0.6.0",
-          "changelog": "Long audio no longer looks stuck at 20%.\n\nWhistle used to transcribe the whole file in one go: the progress bar stopped at 20% until it finished, Cancel had to wait for the end, and long files slowed down more than their length (20 minutes took about 3 minutes). The audio is now transcribed about a minute at a time, cut at quiet moments so no word is split:\n\n- The progress bar moves after every minute of audio.\n- Cancel takes effect within a minute.\n- 20 minutes of audio take about 2 minutes instead of 3, with the same words.\n- With no language set, the first stretch of speech sets the language for the rest of the file.\n\nVersions now follow Subtitld's own: year, month and the release of that month. 26.10.1 comes after 0.0.2, and Subtitld offers it as an update.\n\nThe model, the engine and the add-on are unchanged otherwise: Apache-2.0, offline, CPU only.\n\n**Full Changelog**: https://github.com/Subtitld/addon-whistle/compare/v0.0.2...v26.10.1",
+          "changelog": "Whistle now runs in audio.cpp instead of Cactus Compute's libneedle3, which\nis published only as prebuilt binaries for three systems. That brings the\nadd-on to Haiku, next to Linux, macOS and Windows.\n\nThe model is now a 221 MB GGUF that downloads once, the first time it is\nneeded, and is checked against a pinned sha256. Before, a 16.9 MB model was\nbundled in the zip.\n\naudio.cpp gives text only, so word times are now estimated over the speech\nSilero VAD finds, and the Keywords setting is gone. Windows with less than\n0.3 s of speech are skipped, which keeps music and noise from turning into\nwords.\n\nOn Tears of Steel against its English subtitles:\n- 26.10.1: 382 s; 72% of the reference words found, 62% of the words\n  written right, 53% of cues on a reference cue with the same words.\n- 26.12.1: 17-43 s; 67% found, 71% right, 60% of cues on a matching cue.\n\nOn Haiku, a 90 s excerpt of the film took 14 s through Subtitld.\n\n\n\n## What's Changed\n* Whistle on audio.cpp, and on Haiku by @jonata in https://github.com/Subtitld/addon-whistle/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-whistle/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-whistle/compare/v26.10.1...v26.12.1",
           "downloads": [
             {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.12.1/whistle-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 10058463,
+              "sha256": "806aff974041abb0a474923ca2cb8db2b55c70dbaf966b5603dbcf9d43a453f2"
+            },
+            {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.10.1/whistle-26.10.1-linux-x86_64.zip",
-              "size_bytes": 30753471,
-              "sha256": "194ef7377169f11bc2bf417ce0c9197cb3ee8dc873425b194f141e990a495d7b"
+              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.12.1/whistle-26.12.1-linux-x86_64.zip",
+              "size_bytes": 17945996,
+              "sha256": "5d08bcd3fc727485d7535e7f00b4de6a95e3f177b92d66e356c20527b5af64c6"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.10.1/whistle-26.10.1-macos-arm64.zip",
-              "size_bytes": 28688470,
-              "sha256": "8b33bf0fc8071ebf03a22eb91c39096d0ec22be4e0e250549a10a23b1b561462"
+              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.12.1/whistle-26.12.1-macos-arm64.zip",
+              "size_bytes": 17175677,
+              "sha256": "e2aeae7d634b0680d706f71a6e65c00bc0d743188fdfe6386da893b3cac5c9e7"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.10.1/whistle-26.10.1-windows-x86_64.zip",
-              "size_bytes": 22564033,
-              "sha256": "5c418975f66ff75f7db925a44313945865352f6779927e11654ffe22091765e8"
+              "url": "https://github.com/Subtitld/addon-whistle/releases/download/v26.12.1/whistle-26.12.1-windows-x86_64.zip",
+              "size_bytes": 14697979,
+              "sha256": "8a26bd64ea80ff4d1ed37cbeb2a46f83013c443152a7248f7bc127e0bc1c8ae7"
             }
           ]
         }
