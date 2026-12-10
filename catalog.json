@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-09T23:46:03Z",
+  "generated": "2026-12-10T01:01:41Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -654,30 +654,30 @@
       "accelerators": [],
       "license": "MIT (wrapper) + MIT (python-audio-separator) + per-model licenses (some UVR/MDX checkpoints are CC-BY-NC for non-commercial use)",
       "homepage": "https://github.com/Subtitld/addon-audio-separator",
-      "latest_version": "0.0.5",
+      "latest_version": "26.12.1",
       "releases": [
         {
-          "version": "0.0.5",
+          "version": "26.12.1",
           "min_subtitld": "0.6.0",
-          "changelog": "Automated release for audio-separator v0.0.5.",
+          "changelog": "Automated release for audio-separator v26.12.1.",
           "downloads": [
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v0.0.5/audio-separator-0.0.5-linux-x86_64.zip",
-              "size_bytes": 432429362,
-              "sha256": "a7561c98172b73618bd182178936453cf71d9aca62bdc19cedc3d0064a3fc595"
+              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v26.12.1/audio-separator-26.12.1-linux-x86_64.zip",
+              "size_bytes": 467832599,
+              "sha256": "9cd128abfaf04303096150bb90b8e20ba9f4aee19cdfffd2dfb9acb849fda83b"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v0.0.5/audio-separator-0.0.5-macos-universal.zip",
-              "size_bytes": 312150724,
-              "sha256": "8dcb2e75ec2c00c05a790a6f989d715b29d25cd9f8c351d88b0f882d292d8340"
+              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v26.12.1/audio-separator-26.12.1-macos-universal.zip",
+              "size_bytes": 422140461,
+              "sha256": "e08d78107903d78e08633a40170a65fab46f3d8d1c607ecfffb4b920a33bc067"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v0.0.5/audio-separator-0.0.5-windows-x86_64.zip",
-              "size_bytes": 295499546,
-              "sha256": "b5845c28914373d5944e512a6fc13a7c82dec086b3ba6abf743172749f205a71"
+              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v26.12.1/audio-separator-26.12.1-windows-x86_64.zip",
+              "size_bytes": 311398911,
+              "sha256": "53acc9f90bc89d24c54f0f31b9260fcc5f35c663dd7415bb778ba6ddebb454cd"
             }
           ]
         }
