@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-10T16:59:21Z",
+  "generated": "2026-12-10T17:04:04Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -332,7 +332,7 @@
     {
       "id": "parler-tts",
       "display_name": "Parler-TTS Mini v1 (offline, prompt-driven)",
-      "summary": "Prompt-driven offline TTS. 34 named consistent speakers + free-text voice description. ~2 GB model, ~10-30s per line on CPU, English only.",
+      "summary": "Prompt-driven offline TTS. 34 named consistent speakers + free-text voice description. ~2 GB model, ~10-30s per line on CPU, English only. On Haiku it speaks Indic Parler-TTS on the CPU instead: English and 22 languages of India, 69 named speakers, a 4.7 GB model and about 5 GB of memory.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -341,7 +341,7 @@
       ],
       "compute": "gpu_preferred",
       "accelerators": [],
-      "license": "Apache-2.0 (wrapper) + Apache-2.0 (Parler-TTS Mini v1 weights)",
+      "license": "Apache-2.0 (wrapper) + Apache-2.0 (Parler-TTS Mini v1 weights); Haiku: Apache-2.0 (Indic Parler-TTS weights, ONNX export by naklitechie; Flan-T5 tokenizer), MIT (DAC 44 kHz decoder)",
       "homepage": "https://github.com/Subtitld/addon-parler-tts",
       "latest_version": "26.12.1",
       "releases": [
@@ -1454,7 +1454,7 @@
     {
       "id": "musetalk",
       "display_name": "MuseTalk (GPU lip-sync)",
-      "summary": "High-quality generative lip-sync (visual dubbing) via MuseTalk. Requires an NVIDIA GPU (CUDA) and Python 3.10+. Small download: the PyTorch runtime and multi-GB models install on first use. MIT-licensed and commercial-OK.",
+      "summary": "High-quality generative lip-sync (visual dubbing) via MuseTalk. Requires an NVIDIA GPU (CUDA) and Python 3.10+. Small download: the PyTorch runtime and multi-GB models install on first use. MIT-licensed and commercial-OK. On Haiku it runs on the CPU instead: 4 GB of models, about 5.5 GB of memory and several seconds per video frame; its face detector there is for non-commercial use.",
       "tasks": [
         "video.lipsync"
       ],
@@ -1463,7 +1463,7 @@
       "accelerators": [
         "cuda"
       ],
-      "license": "MIT",
+      "license": "MIT; Haiku: MIT (MuseTalk 1.5, VAE, Whisper, BiSeNet; ONNX export by arghyasur1991) + non-commercial research (InsightFace SCRFD face detector) + BSD-3-Clause (2DFAN4)",
       "homepage": "https://github.com/Subtitld/addon-musetalk",
       "latest_version": "26.12.1",
       "releases": [
