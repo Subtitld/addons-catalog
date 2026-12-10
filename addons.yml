@@ -277,7 +277,11 @@ addons:
     # Default model `Kim_Inst.onnx` (~67 MB) is the standard high-quality
     # MDX-Net instrumental model; users can switch to BS-Roformer (top
     # quality, slow) or Demucs (4-stem) via the per-addon config.
-    summary: "High-quality vocal/music separation using UVR, MDX-Net, BS-Roformer, and Demucs models. Quality > the built-in ffmpeg mid/side trick at the cost of a one-shot model download (~50-500 MB) and a few seconds of inference per minute."
+    # On Haiku (26.12.1 on), where PyTorch does not run, the add-on separates
+    # with BS-RoFormer ep368 (8-bit GGUF, 165 MB) through audio.cpp on the CPU
+    # instead; every model choice maps to it there. About 3 GB of memory and
+    # roughly 40x real time on the build VM.
+    summary: "High-quality vocal/music separation using UVR, MDX-Net, BS-Roformer, and Demucs models. Quality > the built-in ffmpeg mid/side trick at the cost of a one-shot model download (~50-500 MB) and a few seconds of inference per minute. On Haiku it uses BS-RoFormer through audio.cpp on the CPU: a 165 MB model, about 3 GB of memory, and many times as long as the video plays."
     tasks: [audio.separate]
     compute: gpu_preferred
     # Audio separation operates on the waveform, not the language track.
@@ -286,7 +290,7 @@ addons:
     # is correct: a user shopping for "pt-br" providers cares about TTS /
     # ASR coverage, not the separator. Under "Any language" (the default)
     # the empty-languages row passes through and the user sees it.
-    license: "MIT (wrapper) + MIT (python-audio-separator) + per-model licenses (some UVR/MDX checkpoints are CC-BY-NC for non-commercial use)"
+    license: "MIT (wrapper) + MIT (python-audio-separator) + per-model licenses (some UVR/MDX checkpoints are CC-BY-NC for non-commercial use); Haiku: Apache-2.0 (audio.cpp, BS-RoFormer weights, origin undocumented), MIT (ggml, cJSON, libyaml)"
 
   - id: htdemucs
     repo: addon-htdemucs
