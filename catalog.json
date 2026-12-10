@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-10T01:01:41Z",
+  "generated": "2026-12-10T01:04:56Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -645,14 +645,14 @@
     {
       "id": "audio-separator",
       "display_name": "audio-separator (UVR / MDX / Demucs)",
-      "summary": "High-quality vocal/music separation using UVR, MDX-Net, BS-Roformer, and Demucs models. Quality > the built-in ffmpeg mid/side trick at the cost of a one-shot model download (~50-500 MB) and a few seconds of inference per minute.",
+      "summary": "High-quality vocal/music separation using UVR, MDX-Net, BS-Roformer, and Demucs models. Quality > the built-in ffmpeg mid/side trick at the cost of a one-shot model download (~50-500 MB) and a few seconds of inference per minute. On Haiku it uses BS-RoFormer through audio.cpp on the CPU: a 165 MB model, about 3 GB of memory, and many times as long as the video plays.",
       "tasks": [
         "audio.separate"
       ],
       "languages": [],
       "compute": "gpu_preferred",
       "accelerators": [],
-      "license": "MIT (wrapper) + MIT (python-audio-separator) + per-model licenses (some UVR/MDX checkpoints are CC-BY-NC for non-commercial use)",
+      "license": "MIT (wrapper) + MIT (python-audio-separator) + per-model licenses (some UVR/MDX checkpoints are CC-BY-NC for non-commercial use); Haiku: Apache-2.0 (audio.cpp, BS-RoFormer weights, origin undocumented), MIT (ggml, cJSON, libyaml)",
       "homepage": "https://github.com/Subtitld/addon-audio-separator",
       "latest_version": "26.12.1",
       "releases": [
@@ -661,6 +661,12 @@
           "min_subtitld": "0.6.0",
           "changelog": "Automated release for audio-separator v26.12.1.",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v26.12.1/audio-separator-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 8980871,
+              "sha256": "ff1372b48a6cff857a215afc8354c92be45e245e1ea1b00697be2d2359093b6e"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-audio-separator/releases/download/v26.12.1/audio-separator-26.12.1-linux-x86_64.zip",
