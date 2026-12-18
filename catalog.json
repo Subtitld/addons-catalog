@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-18T04:58:40Z",
+  "generated": "2026-12-18T07:45:20Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -141,30 +141,30 @@
       ],
       "license": "MPL 2.0 (XTTS) + CPML for the v2 model — non-commercial without a Coqui license",
       "homepage": "https://github.com/Subtitld/addon-coqui-xtts",
-      "latest_version": "26.11.1",
+      "latest_version": "26.12.1",
       "releases": [
         {
-          "version": "26.11.1",
+          "version": "26.12.1",
           "min_subtitld": "0.6.0",
-          "changelog": "Automated release for coqui-xtts v26.11.1.",
+          "changelog": "Automated release for coqui-xtts v26.12.1.",
           "downloads": [
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.11.1/coqui-xtts-26.11.1-linux-x86_64.zip",
-              "size_bytes": 502411086,
-              "sha256": "94a1e3d01bf4405b623bf7a10ca55436a1705b4de421caad00ee77563b6d9be5"
+              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.12.1/coqui-xtts-26.12.1-linux-x86_64.zip",
+              "size_bytes": 505309700,
+              "sha256": "f39000c9eb692d52a4ba35bad663806f6ca63ed4fff1c8d352098cf753b094f7"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.11.1/coqui-xtts-26.11.1-macos-universal.zip",
-              "size_bytes": 354501153,
-              "sha256": "2a5aebec28fe5bb624bf91d9f0c7dc1f957ed22c93c2c03a6766c3c6344914d2"
+              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.12.1/coqui-xtts-26.12.1-macos-universal.zip",
+              "size_bytes": 356942045,
+              "sha256": "1af23aa6d97e758bce63256c4642c7ec2c9ffc9d4312d041b26e29987c80cf03"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.11.1/coqui-xtts-26.11.1-windows-x86_64.zip",
-              "size_bytes": 352412338,
-              "sha256": "b2e737cb3dbcc9028c2e0de0229d9b48b66ffc82dcb182439c42e54bae756827"
+              "url": "https://github.com/Subtitld/addon-coqui-xtts/releases/download/v26.12.1/coqui-xtts-26.12.1-windows-x86_64.zip",
+              "size_bytes": 355296155,
+              "sha256": "6172d80432d10b93a2a5b254c871d141d584ba1681ddd4a4f8fd333c29952966"
             }
           ]
         }
