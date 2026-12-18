@@ -79,12 +79,15 @@ addons:
   - id: coqui-xtts
     repo: addon-coqui-xtts       # See note on piper-tts above.
     display_name: "Coqui XTTS-v2 (offline + voice clone)"
-    summary: "Multilingual neural TTS with 6-second voice cloning. Heavy: ~2 GB model, CPU or CUDA."
+    # 26.12.1 adds Haiku: XTTS v2 through audio.cpp (Q8_0 GGUF, 568 MB)
+    # on the CPU, every language but Japanese (no MeCab on Haiku).
+    # `languages` is one list for every platform, so ja stays.
+    summary: "Multilingual neural TTS with 6-second voice cloning. Heavy: ~2 GB model, CPU or CUDA. On Haiku it runs through audio.cpp on the CPU instead: a 568 MB model, every language but Japanese."
     tasks: [tts.synthesize]
     compute: gpu_preferred
     accelerators: [cuda]
     languages: [en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko]
-    license: "MPL 2.0 (XTTS) + CPML for the v2 model — non-commercial without a Coqui license"
+    license: "MPL 2.0 (XTTS) + CPML for the v2 model — non-commercial without a Coqui license. On Haiku: Apache-2.0 (audio.cpp) + MIT (ggml) + LGPL (num2words)"
 
   - id: qwen3-tts
     repo: addon-qwen3-tts        # See note on piper-tts above.
@@ -140,11 +143,14 @@ addons:
     # Model weights are CC-BY-NC-4.0 (non-commercial only). We surface
     # this in the license string so the AddonsDialog can warn users
     # before they install — same pattern as coqui-xtts's CPML clause.
-    summary: "Voice-clone neural TTS. Single 'f5-clone' voice; every request needs a 6-15s reference clip. ~1.5 GB model, en+zh only."
+    # 26.12.1 adds Haiku: F5-TTS through audio.cpp on the CPU, en + zh,
+    # slow (about 30x real time); there the reference is at most ~5 s and
+    # its transcript is required (no Whisper to write one).
+    summary: "Voice-clone neural TTS. Single 'f5-clone' voice; every request needs a 6-15s reference clip. ~1.5 GB model, en+zh only. On Haiku it runs through audio.cpp on the CPU instead: slow, a reference of up to 5 seconds, and its transcript is required."
     tasks: [tts.synthesize]
     compute: gpu_preferred
     languages: [en, zh]
-    license: "MIT (wrapper) + CC-BY-NC-4.0 (F5TTS_v1_Base weights, non-commercial only)"
+    license: "MIT (wrapper) + CC-BY-NC-4.0 (F5TTS_v1_Base weights, non-commercial only). On Haiku: Apache-2.0 (audio.cpp) + MIT (ggml, jieba, pypinyin, Vocos)"
 
   - id: parler-tts
     repo: addon-parler-tts       # See note on piper-tts above.
