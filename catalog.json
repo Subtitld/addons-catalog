@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-18T08:13:25Z",
+  "generated": "2026-12-18T08:17:36Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -113,7 +113,7 @@
     {
       "id": "coqui-xtts",
       "display_name": "Coqui XTTS-v2 (offline + voice clone)",
-      "summary": "Multilingual neural TTS with 6-second voice cloning. Heavy: ~2 GB model, CPU or CUDA.",
+      "summary": "Multilingual neural TTS with 6-second voice cloning. Heavy: ~2 GB model, CPU or CUDA. On Haiku it runs through audio.cpp on the CPU instead: a 568 MB model, every language but Japanese.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -139,7 +139,7 @@
       "accelerators": [
         "cuda"
       ],
-      "license": "MPL 2.0 (XTTS) + CPML for the v2 model — non-commercial without a Coqui license",
+      "license": "MPL 2.0 (XTTS) + CPML for the v2 model — non-commercial without a Coqui license. On Haiku: Apache-2.0 (audio.cpp) + MIT (ggml) + LGPL (num2words)",
       "homepage": "https://github.com/Subtitld/addon-coqui-xtts",
       "latest_version": "26.12.1",
       "releases": [
@@ -294,7 +294,7 @@
     {
       "id": "f5-tts",
       "display_name": "F5-TTS (offline, voice clone)",
-      "summary": "Voice-clone neural TTS. Single 'f5-clone' voice; every request needs a 6-15s reference clip. ~1.5 GB model, en+zh only.",
+      "summary": "Voice-clone neural TTS. Single 'f5-clone' voice; every request needs a 6-15s reference clip. ~1.5 GB model, en+zh only. On Haiku it runs through audio.cpp on the CPU instead: slow, a reference of up to 5 seconds, and its transcript is required.",
       "tasks": [
         "tts.synthesize"
       ],
@@ -304,7 +304,7 @@
       ],
       "compute": "gpu_preferred",
       "accelerators": [],
-      "license": "MIT (wrapper) + CC-BY-NC-4.0 (F5TTS_v1_Base weights, non-commercial only)",
+      "license": "MIT (wrapper) + CC-BY-NC-4.0 (F5TTS_v1_Base weights, non-commercial only). On Haiku: Apache-2.0 (audio.cpp) + MIT (ggml, jieba, pypinyin, Vocos)",
       "homepage": "https://github.com/Subtitld/addon-f5-tts",
       "latest_version": "26.12.1",
       "releases": [
@@ -313,6 +313,12 @@
           "min_subtitld": "0.6.0",
           "changelog": "Automated release for f5-tts v26.12.1.",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 29153769,
+              "sha256": "429d0430635978c5839cfa322c1b17c9b905b200dfc1095c16706be122e1591a"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-linux-x86_64.zip",
