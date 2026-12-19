@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T17:15:41Z",
+  "generated": "2026-12-19T17:17:12Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3599,6 +3599,12 @@
           "min_subtitld": "27.01",
           "changelog": "Makes a subtitle follow something flat and rigid in the picture: a sign, a screen,\na logo, a page. Pick Track motion… on a subtitle, draw a box around the thing on\nthe preview, and Subtitld keys the subtitle's margins to move with it. Needs\nSubtitld 27.01 or later.\n\nOptical flow and a homography with OpenCV, on the CPU, many times faster than real\ntime; when something crosses the thing, it finds it again by its features. No\nmodel, nothing downloaded.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`point-tracker-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`point-tracker-<version>-libquadmath-source.tar.gz`.\n\n\n## What's Changed\n* Haiku build; 26.12.2 by @jonata in https://github.com/Subtitld/addon-point-tracker/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-point-tracker/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-point-tracker/compare/v26.12.1...v26.12.2",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 7830504,
+              "sha256": "ed0e669ad4fd76b9043e24df8ca91295422471628bcbecf6d4094e5bc21bd801"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-linux-x86_64.zip",
