@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T00:56:51Z",
+  "generated": "2026-12-19T04:16:28Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3592,30 +3592,30 @@
       "accelerators": [],
       "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
       "homepage": "https://github.com/Subtitld/addon-point-tracker",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "27.01",
-          "changelog": "Makes a subtitle follow something flat and rigid in the picture: a sign, a screen,\na logo, a page. Pick Track motion… on a subtitle, draw a box around the thing on\nthe preview, and Subtitld keys the subtitle's margins to move with it. Needs\nSubtitld 27.01 or later.\n\nOptical flow and a homography with OpenCV, on the CPU, many times faster than real\ntime; when something crosses the thing, it finds it again by its features. No\nmodel, nothing downloaded.\n\nLinux, macOS and Windows; Haiku will follow.\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`point-tracker-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`point-tracker-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-point-tracker/commits/v26.12.1",
+          "changelog": "Makes a subtitle follow something flat and rigid in the picture: a sign, a screen,\na logo, a page. Pick Track motion… on a subtitle, draw a box around the thing on\nthe preview, and Subtitld keys the subtitle's margins to move with it. Needs\nSubtitld 27.01 or later.\n\nOptical flow and a homography with OpenCV, on the CPU, many times faster than real\ntime; when something crosses the thing, it finds it again by its features. No\nmodel, nothing downloaded.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`point-tracker-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`point-tracker-<version>-libquadmath-source.tar.gz`.\n\n\n## What's Changed\n* Haiku build; 26.12.2 by @jonata in https://github.com/Subtitld/addon-point-tracker/pull/1\n\n## New Contributors\n* @jonata made their first contribution in https://github.com/Subtitld/addon-point-tracker/pull/1\n\n**Full Changelog**: https://github.com/Subtitld/addon-point-tracker/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.1/point-tracker-26.12.1-linux-x86_64.zip",
-              "size_bytes": 39718996,
-              "sha256": "d836883f01075a61fb092d3f2c05d58a01f14dcc35b91e21a400bd072ab3a1be"
+              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-linux-x86_64.zip",
+              "size_bytes": 39718228,
+              "sha256": "22e80e4512ccb5cd96b35dc2186e59fd0aecf88fcd9c342ea56b171c20effef8"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.1/point-tracker-26.12.1-macos-arm64.zip",
-              "size_bytes": 24251647,
-              "sha256": "09e2f38e3f76e7c3cfd1ea9bc69572e433fb4141a810b6d1f1085c6bf1be098e"
+              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-macos-arm64.zip",
+              "size_bytes": 24252632,
+              "sha256": "fb737832ad1028a7cbc90f36ef27047e41777e5586eaf66ab3aa93ec280964df"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.1/point-tracker-26.12.1-windows-x86_64.zip",
-              "size_bytes": 26104764,
-              "sha256": "da52e9946034dcc880638f6cc55e924b3a24afab922cfe2b73cc12b3d50f8778"
+              "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-windows-x86_64.zip",
+              "size_bytes": 26106223,
+              "sha256": "234564a62b666c21d4c6d3550b148a1d8b037c6cf0c4eac07665841fc86688e7"
             }
           ]
         }
