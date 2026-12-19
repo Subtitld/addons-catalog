@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T04:28:57Z",
+  "generated": "2026-12-19T04:33:20Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3616,6 +3616,53 @@
               "url": "https://github.com/Subtitld/addon-point-tracker/releases/download/v26.12.2/point-tracker-26.12.2-windows-x86_64.zip",
               "size_bytes": 26106223,
               "sha256": "234564a62b666c21d4c6d3550b148a1d8b037c6cf0c4eac07665841fc86688e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object-tracker",
+      "display_name": "Object tracker (motion tracking)",
+      "summary": "Makes a subtitle follow a person, a face, an animal or a thing in the picture: draw a box around it on the preview and its margins are keyed to move with it. Offline, on the CPU, faster than real time; its model is under 1 MB and comes with it.",
+      "tasks": [
+        "video.track"
+      ],
+      "languages": [],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV, VitTrack model); BSD-3-Clause (NumPy, protobuf), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "homepage": "https://github.com/Subtitld/addon-object-tracker",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "27.01",
+          "changelog": "Makes a subtitle follow a person, a face, an animal or a thing in the picture. Pick\nTrack motion… on a subtitle, draw a box around it on the preview, and Subtitld keys\nthe subtitle's margins to move with it. Needs Subtitld 27.01 or later.\n\nVitTrack, OpenCV's small vision-transformer tracker, on the CPU, faster than real\ntime. Its model (under 1 MB, Apache-2.0) is in the archive; nothing is downloaded.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, numpy and the VitTrack model). The complete corresponding source is\n`object-tracker-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`object-tracker-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-object-tracker/commits/v26.12.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-object-tracker/releases/download/v26.12.1/object-tracker-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 11810821,
+              "sha256": "934d83bd2fabde6350914d20031acd91ec6b798fe65db3b46c2b8fdf45459940"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-object-tracker/releases/download/v26.12.1/object-tracker-26.12.1-linux-x86_64.zip",
+              "size_bytes": 43504311,
+              "sha256": "c83f8f71a8e81c9b96c35d147c9625dc2f259cf37d039f94a4d4dc3de8636315"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-object-tracker/releases/download/v26.12.1/object-tracker-26.12.1-macos-arm64.zip",
+              "size_bytes": 26991062,
+              "sha256": "5307442a20515602c0688bc7d37182bf52ada41e3b7acb1ee90cd3f1efd70e11"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-object-tracker/releases/download/v26.12.1/object-tracker-26.12.1-windows-x86_64.zip",
+              "size_bytes": 29267554,
+              "sha256": "c8dd70f393e5a76c2bf123010998fd421460fae32ff4038dc01922079d0ed403"
             }
           ]
         }
