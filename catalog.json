@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T05:23:53Z",
+  "generated": "2026-12-19T05:28:25Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3663,6 +3663,53 @@
               "url": "https://github.com/Subtitld/addon-object-tracker/releases/download/v26.12.1/object-tracker-26.12.1-windows-x86_64.zip",
               "size_bytes": 29267554,
               "sha256": "c8dd70f393e5a76c2bf123010998fd421460fae32ff4038dc01922079d0ed403"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edgetam",
+      "display_name": "EdgeTAM (accurate motion tracking)",
+      "summary": "Makes a subtitle follow a person, a face, an animal or a thing in the picture by its outline: draw a box around it on the preview and its margins are keyed to move with it. Slower than the object tracker (about a second a frame, on the CPU) and steadier: it stays on what it was shown through turns, crowds and things passing in front. Offline; its model comes with it.",
+      "tasks": [
+        "video.track"
+      ],
+      "languages": [],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "GPL-3.0-or-later (add-on); Apache-2.0 (EdgeTAM model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "homepage": "https://github.com/Subtitld/addon-edgetam",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "27.01",
+          "changelog": "Makes a subtitle follow a person, a face, an animal or a thing in the picture. Pick\nTrack motion… on a subtitle, draw a box around it on the preview, and Subtitld keys\nthe subtitle's margins to move with it. Needs Subtitld 27.01 or later.\n\nEdgeTAM, a small Segment Anything 2, follows the thing by its outline, on ONNX\nRuntime on the CPU: about a second a frame, slower than the object tracker add-on and\nsteadier through turns, crowds and things passing in front. Its four graphs (about\n62 MB, Apache-2.0) are in the archive; nothing is downloaded.\n\nLinux, macOS, Windows and Haiku. The Haiku archive runs on HaikuPorts' Python, numpy\nand ONNX Runtime, which Subtitld offers to install.\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (ONNX Runtime, numpy and the EdgeTAM\nmodel). The complete corresponding source is\n`edgetam-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`edgetam-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-edgetam/commits/v26.12.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-edgetam/releases/download/v26.12.1/edgetam-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 53717009,
+              "sha256": "9ea2760da1846f266a3668a129506cc4e495d007f71850005d3be74e33c6d2ec"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-edgetam/releases/download/v26.12.1/edgetam-26.12.1-linux-x86_64.zip",
+              "size_bytes": 99610568,
+              "sha256": "0dd79e315bb0ad6e1b129aa8091f0076391a3be03868da4d8159bbb076f21731"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-edgetam/releases/download/v26.12.1/edgetam-26.12.1-macos-arm64.zip",
+              "size_bytes": 94166645,
+              "sha256": "a0127dac22e17ff4e1472ce755c5f4921ea99f1f9c7b396288d4a8228c380506"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-edgetam/releases/download/v26.12.1/edgetam-26.12.1-windows-x86_64.zip",
+              "size_bytes": 89235493,
+              "sha256": "9d7383f204bb16509d95ba21883354ea6375b5b9dcce43c47ed0e50e9401261b"
             }
           ]
         }
