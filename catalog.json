@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-18T21:50:01Z",
+  "generated": "2026-12-19T00:53:04Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -306,36 +306,30 @@
       "accelerators": [],
       "license": "MIT (wrapper) + CC-BY-NC-4.0 (F5TTS_v1_Base weights, non-commercial only). On Haiku: Apache-2.0 (audio.cpp) + MIT (ggml, jieba, pypinyin, Vocos)",
       "homepage": "https://github.com/Subtitld/addon-f5-tts",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "0.6.0",
-          "changelog": "Automated release for f5-tts v26.12.1.",
+          "changelog": "Automated release for f5-tts v26.12.2.",
           "downloads": [
             {
-              "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 29153769,
-              "sha256": "429d0430635978c5839cfa322c1b17c9b905b200dfc1095c16706be122e1591a"
-            },
-            {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-linux-x86_64.zip",
-              "size_bytes": 696690213,
-              "sha256": "c102c485f7f040fce54b96f54e1a342d45c8759dafbf051fb1bdd505ee421eee"
+              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.2/f5-tts-26.12.2-linux-x86_64.zip",
+              "size_bytes": 696758758,
+              "sha256": "5474a6b767096f26010db702e2c3a4fb32e1ba8a7919967fb7097d35d92e3392"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-macos-universal.zip",
-              "size_bytes": 519481692,
-              "sha256": "5d1bf19ee8501121ab74742ae6b4ab5a57155abc9b5364186dbce6a39170df96"
+              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.2/f5-tts-26.12.2-macos-universal.zip",
+              "size_bytes": 519549257,
+              "sha256": "aa6aaa622d7dfa6e01723faafadd4974b3b7267b82b920ad933311fb49436624"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.1/f5-tts-26.12.1-windows-x86_64.zip",
-              "size_bytes": 443556692,
-              "sha256": "955b6a2dc7ba3fe235360454d796042bc709ffac2ed3048a8e5887a76f89a521"
+              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.2/f5-tts-26.12.2-windows-x86_64.zip",
+              "size_bytes": 443623606,
+              "sha256": "c31f201e94bbe749efbc9ade9d50fa9b7be7bf278ec1ff156f73a86a772d6aae"
             }
           ]
         }
