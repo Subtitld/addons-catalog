@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T00:53:04Z",
+  "generated": "2026-12-19T00:56:51Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -313,6 +313,12 @@
           "min_subtitld": "0.6.0",
           "changelog": "Automated release for f5-tts v26.12.2.",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.2/f5-tts-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 29153940,
+              "sha256": "b78aa0892432d23b898520f494b3d930e7d0867e6239d9091fe81a531dad20ca"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-f5-tts/releases/download/v26.12.2/f5-tts-26.12.2-linux-x86_64.zip",
