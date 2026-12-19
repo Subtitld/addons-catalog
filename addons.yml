@@ -951,12 +951,14 @@ addons:
     # to find the thing again after it was hidden. Reads raw grey frames
     # ('gray'), centre only, in picture fractions. A small OpenCV build
     # (core, imgproc, imgcodecs, video, calib3d, features2d, flann), no video
-    # codecs; Linux zip at glibc 2.28. A Subtitld before 27.01 does not know
-    # the task: the floor keeps it out of their add-ons panel.
+    # codecs; Linux zip at glibc 2.28. Haiku (26.12.2 on): runs from source on
+    # HaikuPorts' python3.14 + numpy with its own static cv2 built on Haiku
+    # (no imgcodecs), zip attached by hand. A Subtitld before 27.01 does not
+    # know the task: the floor keeps it out of their add-ons panel.
     summary: "Makes a subtitle follow something flat and rigid in the picture, a sign, a screen or a logo: draw a box around it on the preview and its margins are keyed to move with it. Offline, on the CPU, many times faster than real time."
     tasks: [video.track]
     compute: cpu
-    license: "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    license: "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release; on Haiku numpy is the system's"
     min_subtitld: "27.01"
   - id: object-tracker
     repo: addon-object-tracker
