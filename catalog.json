@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T17:17:12Z",
+  "generated": "2026-12-19T17:22:56Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3590,7 +3590,7 @@
       "languages": [],
       "compute": "cpu",
       "accelerators": [],
-      "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release; on Haiku numpy is the system's",
       "homepage": "https://github.com/Subtitld/addon-point-tracker",
       "latest_version": "26.12.2",
       "releases": [
