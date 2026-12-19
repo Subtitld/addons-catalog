@@ -988,3 +988,49 @@ addons:
     compute: cpu
     license: "GPL-3.0-or-later (add-on); Apache-2.0 (EdgeTAM model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
     min_subtitld: "27.01"
+  - id: opencv-inpaint
+    repo: addon-opencv-inpaint
+    display_name: "OpenCV inpaint (fast removal)"
+    # Serves video.patch with one effect, "Remove, fast" (id 'remove',
+    # "selection": true): Subtitld sends the layer's keyed selection or mask
+    # as mask_path and the add-on fills the hole frame by frame with
+    # cv2.inpaint (Telea or Navier-Stokes). Can take only light or dark
+    # letters of a caption (removal.py, shared with lama and propainter).
+    # Small OpenCV build (core, imgproc, imgcodecs, photo, calib3d,
+    # features2d, flann), no codecs; Linux zip at glibc 2.28; on Haiku
+    # HaikuPorts' Python with its own static cv2. Selection effects arrive
+    # in 27.01.
+    summary: "Takes burned-in subtitles, a logo, a watermark or a small thing out of the video: select it on a video layer and the hole is filled in from its edge, in milliseconds a frame. Can take only the light or dark letters of a caption. Best for thin things; a wide area comes out smudged."
+    tasks: [video.patch]
+    compute: cpu
+    license: "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    min_subtitld: "27.01"
+  - id: lama
+    repo: addon-lama
+    display_name: "LaMa (removal, filled in)"
+    # Serves video.patch with one effect, "Remove, filled in" (id 'remove',
+    # "selection": true): LaMa (Carve/LaMa-ONNX lama_fp32.onnx, 208 MB,
+    # Apache-2.0, in the zip) on ONNX Runtime, at 512 x 512 around the hole
+    # (a row of squares for a long subtitle line), laid back at full size.
+    # Frame by frame. Linux zip at glibc 2.28; on Haiku HaikuPorts' Python,
+    # numpy and onnxruntime. Selection effects arrive in 27.01.
+    summary: "Takes burned-in subtitles, a logo, a watermark or a thing out of the video: select it on a video layer and LaMa paints what would be behind it, frame by frame, about a second a frame on the CPU. Can take only the light or dark letters of a caption. Rebuilds wide areas far better than OpenCV. Offline; its model comes with it."
+    tasks: [video.patch]
+    compute: cpu
+    license: "GPL-3.0-or-later (add-on); Apache-2.0 (LaMa model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    min_subtitld: "27.01"
+  - id: propainter
+    repo: addon-propainter
+    display_name: "ProPainter (accurate removal)"
+    # Serves video.patch with one effect, "Remove, accurate" (id 'remove',
+    # "selection": true): ProPainter as Moonbox's ten int8 ONNX graphs
+    # (moonbox-dev/ProPainter-ONNX, ~54 MB, S-Lab License 1.0, non-commercial,
+    # in the zip), loops in numpy; windows of 60 frames overlapping by 8;
+    # RAFT at half the working size. Slow on the CPU. Linux zip at glibc
+    # 2.28; on Haiku HaikuPorts' Python, numpy and onnxruntime. Selection
+    # effects arrive in 27.01.
+    summary: "Takes text, a logo, a thing or a person out of the video: select it on a video layer and ProPainter fills the hole from the frames around it, along the optical flow, so the fill holds still and moves with the picture. Slow: several seconds a frame on the CPU. Offline; its model comes with it. Non-commercial use only."
+    tasks: [video.patch]
+    compute: cpu
+    license: "GPL-3.0-or-later (add-on); S-Lab License 1.0, non-commercial (ProPainter model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    min_subtitld: "27.01"
