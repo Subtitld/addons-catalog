@@ -973,3 +973,18 @@ addons:
     compute: cpu
     license: "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV, VitTrack model); BSD-3-Clause (NumPy, protobuf), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
     min_subtitld: "27.01"
+  - id: edgetam
+    repo: addon-edgetam
+    display_name: "EdgeTAM (accurate motion tracking)"
+    # Serves video.track with one tracker, "People and things, accurate"
+    # (kind 'object', speed 'slow'): Meta's EdgeTAM (a small SAM 2) as four
+    # ONNX graphs (jax-image-tools/edgetam-video-onnx, ~62 MB, Apache-2.0, in
+    # the zip) on ONNX Runtime, memory bank in numpy; lost when the object
+    # score says it is not in the picture. ~0.7-1 s a frame on 4 threads.
+    # Reads raw RGB frames ('rgb', Subtitld/subtitld#126, 27.01). Linux zip at
+    # glibc 2.28; on Haiku HaikuPorts' Python, numpy and onnxruntime.
+    summary: "Makes a subtitle follow a person, a face, an animal or a thing in the picture by its outline: draw a box around it on the preview and its margins are keyed to move with it. Slower than the object tracker (about a second a frame, on the CPU) and steadier: it stays on what it was shown through turns, crowds and things passing in front. Offline; its model comes with it."
+    tasks: [video.track]
+    compute: cpu
+    license: "GPL-3.0-or-later (add-on); Apache-2.0 (EdgeTAM model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    min_subtitld: "27.01"
