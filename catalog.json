@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T21:43:48Z",
+  "generated": "2026-12-20T03:09:24Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3857,6 +3857,53 @@
               "url": "https://github.com/Subtitld/addon-propainter/releases/download/v26.12.1/propainter-26.12.1-windows-x86_64.zip",
               "size_bytes": 83041709,
               "sha256": "3823d43286c4865e68f244351ad3e6f36f97ea7bb615e05cf17ab162ea56ccc2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face-tracker",
+      "display_name": "Face tracker",
+      "summary": "Makes a subtitle follow a person's face: draw a box around it on the preview and its margins are keyed to move with it. It knows the person by their face, so it finds them again after they turn away, leave the picture or someone crosses them. Offline, on the CPU; its models come with it.",
+      "tasks": [
+        "video.track"
+      ],
+      "languages": [],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV, SFace model); MIT (YuNet model); BSD-3-Clause (NumPy, protobuf), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "homepage": "https://github.com/Subtitld/addon-face-tracker",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "27.01",
+          "changelog": "Makes a subtitle follow a person's face. Pick Track motion… on a subtitle, draw a box\naround the face on the preview, and Subtitld keys the subtitle's margins to move with\nit. It knows the person by their face, so it finds them again after they turn away,\nleave the picture or someone crosses them. Needs Subtitld 27.01 or later.\n\nYuNet finds the faces and SFace tells whose they are, through OpenCV on the CPU. The\nmodels (38 MB; YuNet MIT, SFace Apache-2.0) are in the archive; nothing is downloaded.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, numpy and the two models). The complete corresponding source is\n`face-tracker-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`face-tracker-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-face-tracker/commits/v26.12.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-face-tracker/releases/download/v26.12.1/face-tracker-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 47687601,
+              "sha256": "78469d61e1beb1f92f597715243c8b7deb1821f4cc241a4f91af3efdfcc597c6"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-face-tracker/releases/download/v26.12.1/face-tracker-26.12.1-linux-x86_64.zip",
+              "size_bytes": 79404952,
+              "sha256": "45117c9e495d3d6148949baef5cd703ba6246e42c0ba0875faccafae6606e348"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-face-tracker/releases/download/v26.12.1/face-tracker-26.12.1-macos-arm64.zip",
+              "size_bytes": 62822242,
+              "sha256": "86e5f4c7ac8235e12bd89aabbaa96afe90c65cc3f18ccb77de7cac33b639b65b"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-face-tracker/releases/download/v26.12.1/face-tracker-26.12.1-windows-x86_64.zip",
+              "size_bytes": 65143996,
+              "sha256": "ff7507f5ddb3f5b93953be4b91d0ca1c88209c0af35715d2fa60c5bebde4cf6f"
             }
           ]
         }
