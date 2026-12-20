@@ -1036,3 +1036,20 @@ addons:
     compute: cpu
     license: "GPL-3.0-or-later (add-on); S-Lab License 1.0, non-commercial (ProPainter model); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
     min_subtitld: "27.01"
+
+  - id: face-tracker
+    repo: addon-face-tracker
+    display_name: "Face tracker"
+    # Serves video.track with one tracker, "Faces" (kind 'object', speed
+    # 'fast'): YuNet finds every face on a frame and SFace fingerprints them
+    # (both OpenCV model zoo, through cv2.FaceDetectorYN/FaceRecognizerSF, in
+    # the zip, 38 MB); the face most like the one drawn is followed, so the
+    # person is found again after leaving the picture or being crossed. Reads
+    # raw RGB frames ('rgb', Subtitld/subtitld#126, 27.01). OpenCV built with
+    # objdetect; Linux zip at glibc 2.28; on Haiku HaikuPorts' Python and numpy
+    # with the add-on's own static cv2 (HaikuPorts' has no FaceDetectorYN).
+    summary: "Makes a subtitle follow a person's face: draw a box around it on the preview and its margins are keyed to move with it. It knows the person by their face, so it finds them again after they turn away, leave the picture or someone crosses them. Offline, on the CPU; its models come with it."
+    tasks: [video.track]
+    compute: cpu
+    license: "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV, SFace model); MIT (YuNet model); BSD-3-Clause (NumPy, protobuf), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+    min_subtitld: "27.01"
