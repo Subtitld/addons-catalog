@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-23T18:36:17Z",
+  "generated": "2026-12-23T18:41:40Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -749,6 +749,53 @@
               "url": "https://github.com/Subtitld/addon-htdemucs/releases/download/v26.11.2/htdemucs-26.11.2-windows-x86_64.zip",
               "size_bytes": 13584688,
               "sha256": "09a5a1068fd95ec53d1feea4bf89fcdbe971b6855c694c6cd84d9bd39c441970"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deformer",
+      "display_name": "DeFormer (accurate voice and music separation)",
+      "summary": "Splits a video's sound into the voice and the background (music and effects) with Meta's DeFormer, a music separator released in December 2026 that tells twelve kinds of instruments apart. Made for a graphics card: without one it is very slow, many times longer than the video plays, and suits short clips. Offline; a 184 MB model downloads on first use. Non-commercial use only.",
+      "tasks": [
+        "audio.separate"
+      ],
+      "languages": [],
+      "compute": "gpu_preferred",
+      "accelerators": [],
+      "license": "GPL-3.0-or-later (add-on); CC BY-NC 4.0, non-commercial (DeFormer); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
+      "homepage": "https://github.com/Subtitld/addon-deformer",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "0.6.0",
+          "changelog": "Splits a video's sound into the voice and the background with Meta's DeFormer, a music\nseparator that tells twelve kinds of instruments apart. Subtitld then plays the two\napart, and dubbing keeps the background under the new voice.\n\nIt is made for a graphics card, and uses NVIDIA, AMD, Intel and Apple ones through ONNX\nRuntime's WebGPU provider. Without one it runs on the processor and is very slow, many\ntimes longer than the video plays; HTDemucs is the add-on for that.\n\nLinux, macOS, Windows and Haiku (on the processor). Meta's checkpoint, 184 MB or 610 MB,\ndownloads from Hugging Face on the first separation. **DeFormer is CC BY-NC 4.0: not for\ncommercial use.**\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with the\nlicence of everything in it. The complete corresponding source is\n`deformer-<version>-source.tar.gz` in this release. The Linux archive also carries\nlibquadmath (LGPL-2.1, with numpy); its source is\n`deformer-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-deformer/commits/v26.12.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-deformer/releases/download/v26.12.1/deformer-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 261821,
+              "sha256": "041d0a42627c96423ace96e08a363f67dfcd1491ab31888b472b9989b75e434d"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-deformer/releases/download/v26.12.1/deformer-26.12.1-linux-x86_64.zip",
+              "size_bytes": 53467973,
+              "sha256": "980e58467a3485aeac074fcbe3c3e05b646e67bb065ab0e84b7c6b28052e7b41"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-deformer/releases/download/v26.12.1/deformer-26.12.1-macos-arm64.zip",
+              "size_bytes": 46127262,
+              "sha256": "8ad52fe20f52223cbb1c64e67171de48372a7eefcd62f1b668096a23187910c1"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-deformer/releases/download/v26.12.1/deformer-26.12.1-windows-x86_64.zip",
+              "size_bytes": 54266957,
+              "sha256": "61d988994d8cfd1ba9284080a8c874e4774d74835ba811c53468f455499207bf"
             }
           ]
         }
@@ -1910,36 +1957,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on); MIT (Chatterbox code and weights); preset clips public domain (LibriVox) and CC-BY-4.0 (LibriTTS-R); the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
       "homepage": "https://github.com/Subtitld/addon-chatterbox",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "0.6.0",
-          "changelog": "**New: numbers are spoken.** Multilingual lines now have their numbers spelled out in the line's language before Chatterbox reads them, so \"Ela tem 46 anos\" is said as \"quarenta e seis\" instead of mumbled. Thousands separators, decimal marks, minus signs, percentages and ordinals (1º, 2ª, 3rd) are read as each language writes them. Greek, Hindi, Malay and Swahili keep their digits. num2words (LGPL-2.1) now ships in every archive as plain .py files.\n\nVoice-cloning text-to-speech for Subtitld with Resemble AI's Chatterbox: 20\nlanguages at 24 kHz with Chatterbox Multilingual, or English with Chatterbox Turbo,\nin the speaker's own voice cloned from the video, or in a preset voice.\n\nThe Haiku archive holds the add-on only: it runs on HaikuPorts' Python 3.14, with\nnumpy from HaikuPorts and ONNX Runtime from hpkg.subtitld.org, which Subtitld offers\nto install.\n\nThe archive holds the add-on, ONNX Runtime and the preset voice clips. A model\n(Multilingual 1.3 GB, Turbo 0.7 GB) downloads on its first line, at a pinned\nrevision, checked by sha256. It runs on the CPU at about real time.\n\nThe add-on is Apache-2.0; the Chatterbox models are MIT. Each archive carries\n`THIRD_PARTY_LICENSES/` with the licence of everything frozen into it, and the\npreset clips are credited in `bin/_internal/chatterbox_addon/presets/README.md`. The\nLinux archive carries libquadmath (LGPL-2.1, with numpy); its complete source is\n`chatterbox-<version>-libquadmath-source.tar.gz` in this release.\n\n\n## What's Changed\n* Chatterbox add-on 26.12.1: numbers spelled out by @jonata in https://github.com/Subtitld/addon-chatterbox/pull/2\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-chatterbox/compare/v26.11.1...v26.12.1",
+          "changelog": "**New: a single word is enough to clone.** A speaker whose only line is one short word used to fail with \"The reference clip is shorter than a second\". Clips from 0.3 seconds now work; 5 to 20 seconds still give the closest voice.\n\nVoice-cloning text-to-speech for Subtitld with Resemble AI's Chatterbox: 20\nlanguages at 24 kHz with Chatterbox Multilingual, or English with Chatterbox Turbo,\nin the speaker's own voice cloned from the video, or in a preset voice.\n\nThe Haiku archive holds the add-on only: it runs on HaikuPorts' Python 3.14, with\nnumpy from HaikuPorts and ONNX Runtime from hpkg.subtitld.org, which Subtitld offers\nto install.\n\nThe archive holds the add-on, ONNX Runtime and the preset voice clips. A model\n(Multilingual 1.3 GB, Turbo 0.7 GB) downloads on its first line, at a pinned\nrevision, checked by sha256. It runs on the CPU at about real time.\n\nThe add-on is Apache-2.0; the Chatterbox models are MIT. Each archive carries\n`THIRD_PARTY_LICENSES/` with the licence of everything frozen into it, and the\npreset clips are credited in `bin/_internal/chatterbox_addon/presets/README.md`. The\nLinux archive carries libquadmath (LGPL-2.1, with numpy); its complete source is\n`chatterbox-<version>-libquadmath-source.tar.gz` in this release.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-chatterbox/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
               "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.1/chatterbox-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 4325894,
-              "sha256": "59faaa988d23ee78c209d697e98568b5b6174746ed3591e23ed9a4a8ab9675c4"
+              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.2/chatterbox-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 4326126,
+              "sha256": "d2787e87530446bafb65fcc041c2a55e7a39adf0953883903d35d0e7c0bbf26b"
             },
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.1/chatterbox-26.12.1-linux-x86_64.zip",
-              "size_bytes": 63431551,
-              "sha256": "29e6af1745ca8dca7009ca4c2d35e47a4b06529ae4d2bce54103f873734ab985"
+              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.2/chatterbox-26.12.2-linux-x86_64.zip",
+              "size_bytes": 63433754,
+              "sha256": "6a153eb4fe3ffa8fc7bf987c148ef52c474d6ce51adc00b49e84dc7c76a998ac"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.1/chatterbox-26.12.1-macos-arm64.zip",
-              "size_bytes": 44106549,
-              "sha256": "c854afdb4e4b7af81713ca1a06cb588ea960e0a0d60c4b7b8518f1ef2571805d"
+              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.2/chatterbox-26.12.2-macos-arm64.zip",
+              "size_bytes": 44106944,
+              "sha256": "9e9d9215c8b53104040b9d355c8c5d466f1b3d2c255cd1bb12e8a3ed12d8534b"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.1/chatterbox-26.12.1-windows-x86_64.zip",
-              "size_bytes": 39034722,
-              "sha256": "75f64662879c71c85b8845d65c035c8599f9d70aeb4791fe3950aa78c1f11e74"
+              "url": "https://github.com/Subtitld/addon-chatterbox/releases/download/v26.12.2/chatterbox-26.12.2-windows-x86_64.zip",
+              "size_bytes": 39035454,
+              "sha256": "b60d295f19e06de786283320af27056cc535af451beab2c33d140befc7b8d3fc"
             }
           ]
         }
