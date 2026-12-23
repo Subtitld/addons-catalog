@@ -682,6 +682,23 @@ addons:
     ]
     license: "Apache-2.0 (add-on, Tesseract, tessdata_fast models); BSD-2-Clause (Leptonica); GCC runtime library exception (static C++ runtime)"
 
+  - id: visionpsy2
+    repo: addon-visionpsy2
+    display_name: "VisionPsy2 OCR (picture subtitles)"
+    # Serves ocr.recognize with Tether AI Research's VisionPsy2-850M
+    # (Apache-2.0, fine-tuned from Qwen3.5-0.8B), Q4_K_M imatrix GGUF + Q8
+    # vision projector (577 MB, downloaded once, sha256-pinned), in
+    # llama.cpp v1.2.0's llama-server over HTTP on 127.0.0.1, CPU only. One
+    # model for all; the languages listed are those it read well (not Thai).
+    # Slower than PP-OCRv5 by far; for Hebrew, Vietnamese and what the others
+    # misread. Linux zip at glibc 2.28; Windows has an SSE4.2 and an AVX2
+    # server; on Haiku HaikuPorts' Python and a llama-server built on Haiku.
+    summary: "Reads picture subtitles (DVD's VobSub, Blu-ray's PGS, as files or video tracks) as text with VisionPsy2, a small vision-language model, so Subtitld can open and edit them. One model reads 19 languages, Hebrew and Vietnamese among them. Offline, on the CPU, much slower than the other OCR add-ons, some seconds a subtitle; the model (577 MB) downloads once."
+    tasks: [ocr.recognize]
+    compute: cpu
+    languages: [ar, cs, de, el, en, es, fr, he, hi, it, ja, ko, pl, pt, ru, tr, uk, vi, zh]
+    license: "Apache-2.0 (add-on and VisionPsy2 weights); MIT (llama.cpp)"
+    min_subtitld: "26.11"
   - id: scyllasband
     repo: addon-scyllasband
     display_name: "Scylla's Band (offline, 6 languages)"
