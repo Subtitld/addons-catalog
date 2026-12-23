@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-23T18:19:56Z",
+  "generated": "2026-12-23T18:25:27Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -2190,6 +2190,73 @@
               "url": "https://github.com/Subtitld/addon-tesseract/releases/download/v26.11.2/tesseract-26.11.2-windows-x86_64.zip",
               "size_bytes": 12847684,
               "sha256": "635902bfc8f344f7e74ffa8d814ffc982d587c216be571e3a82db07fd3118d81"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visionpsy2",
+      "display_name": "VisionPsy2 OCR (picture subtitles)",
+      "summary": "Reads picture subtitles (DVD's VobSub, Blu-ray's PGS, as files or video tracks) as text with VisionPsy2, a small vision-language model, so Subtitld can open and edit them. One model reads 19 languages, Hebrew and Vietnamese among them. Offline, on the CPU, much slower than the other OCR add-ons, some seconds a subtitle; the model (577 MB) downloads once.",
+      "tasks": [
+        "ocr.recognize"
+      ],
+      "languages": [
+        "ar",
+        "cs",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "he",
+        "hi",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "tr",
+        "uk",
+        "vi",
+        "zh"
+      ],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "Apache-2.0 (add-on and VisionPsy2 weights); MIT (llama.cpp)",
+      "homepage": "https://github.com/Subtitld/addon-visionpsy2",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "26.11",
+          "changelog": "First release: reads picture subtitles (DVD VobSub, Blu-ray PGS, DVB) as text with VisionPsy2-850M, a small vision-language model, so Subtitld can open and edit them.\n\n- One model for 19 languages, Hebrew and Vietnamese among them. Thai is not supported: too many of its letters are misread.\n- Offline and on the CPU. The model (577 MB) downloads once, the first time it is needed.\n- Slow: some seconds a subtitle. For everyday subtitles, PP-OCRv5 is much faster.\n- Reading setting: Fast, Balanced (looks again, enlarged, when unsure) or Careful.\n- Linux (glibc 2.28 or newer), Windows, macOS on Apple silicon, and Haiku.\n\nNeeds Subtitld 26.11 or newer.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-visionpsy2/commits/v26.12.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-visionpsy2/releases/download/v26.12.1/visionpsy2-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 16458390,
+              "sha256": "a703cfbdeaf328ff828d6ed36063a8ebaca12967cbd7a37664f682570c8e2f61"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-visionpsy2/releases/download/v26.12.1/visionpsy2-26.12.1-linux-x86_64.zip",
+              "size_bytes": 24227177,
+              "sha256": "2e734329f1c242fc63a9e17fe82fa0db8740251111ae245e9ad693aa7a5546bb"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-visionpsy2/releases/download/v26.12.1/visionpsy2-26.12.1-macos-arm64.zip",
+              "size_bytes": 21068908,
+              "sha256": "e1872c5547e407c1eb1c09fbee8083864f2696a30114fc3fddb7329a31d30cba"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-visionpsy2/releases/download/v26.12.1/visionpsy2-26.12.1-windows-x86_64.zip",
+              "size_bytes": 19346073,
+              "sha256": "f9312675c26e9d9e4516f8405bf81f8babf415978e48dd515071b5e7d4325684"
             }
           ]
         }
