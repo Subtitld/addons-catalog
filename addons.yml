@@ -1072,3 +1072,23 @@ addons:
     accelerators: [mps]
     languages: [af, ar, as, ast, az, ba, be, bg, bn, bs, ca, ceb, ckb, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, ga, gl, gu, ha, he, hi, hr, ht, hu, hy, id, is, it, ja, jv, ka, kab, kam, kea, kk, kn, ko, ky, la, lb, lg, ln, lt, luo, lv, mhr, mi, mk, ml, mn, mr, ms, mt, ne, nl, "no", nso, ny, oc, om, pa, pl, ps, pt, ro, ru, rw, sd, sk, sl, sn, so, sq, sr, sv, sw, ta, te, tg, th, tl, tr, ug, uk, umb, ur, uz, vi, xh, zh, zu]
     license: "Apache-2.0 (add-on, audio.cpp); Boson Higgs TTS 3 Research and Non-Commercial License (model and preset voices); MIT (ggml, cJSON, libyaml, utf8proc, llama.cpp's tokenizer)"
+
+  - id: velvetvoice
+    repo: addon-velvetvoice
+    display_name: "VelvetVoice (offline, voice clone, English)"
+    # Yatharth Sharma's VelvetVoice (Apache-2.0 code, CC BY 4.0 weights): Pocket
+    # TTS english_18m / english_7m_2026-10 with the voice-cloning encoder, run
+    # by Kyutai's own pocket-tts binary (MIT), as addon-pocket-tts does; no
+    # torch, no numpy. The add-on converts VelvetVoice's .pt itself with the
+    # standard library, flow gain 1.1 baked in, then deletes it. Clones from the
+    # clip alone, no transcript. 23 built-in voices (Pocket TTS's 27 less the NC
+    # and unlicensed ones) and 29 from VelvetVoice's described-voice library,
+    # rendered once with MioCodec and shipped as clips. 24 kHz. Left out: the
+    # 48 kHz enhancer, free-text voice descriptions, the text normalizer.
+    # Downloads 278 MB (small, default) or 151 MB (mini) on first use, pinned,
+    # sha256-checked; x86 needs AVX2 and FMA.
+    summary: "Offline English TTS in the speaker's own voice, cloned from a few seconds of the video with no transcript needed, or in 52 ready-made voices. Small and several times faster than real time on a CPU; the 278 MB model downloads on first use."
+    tasks: [tts.synthesize]
+    compute: cpu
+    languages: [en]
+    license: "Apache-2.0 (add-on, VelvetVoice code); MIT (pocket-tts binary); CC-BY-4.0 (weights, library voices); built-in voices CC0 or CC-BY-4.0"
