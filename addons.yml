@@ -320,6 +320,22 @@ addons:
     compute: cpu
     license: "Apache-2.0 (add-on, audio.cpp) + MIT (HTDemucs weights)"
 
+  - id: deformer
+    repo: addon-deformer
+    display_name: "DeFormer (accurate voice and music separation)"
+    # Meta's DeFormer (December 2026, twelve stems, CC BY-NC 4.0) on ONNX
+    # Runtime: graphs without weights in the zip, Meta's own checkpoint
+    # (184 MB, or 610 MB for the medium size) downloaded on first use, pinned
+    # and sha256-checked. The vocals stem as the voice, the mix minus it as
+    # the background, 48 kHz mono FLAC like the built-in. WebGPU provider on a
+    # graphics card, tried against the CPU before it is used; without a card
+    # minutes for every few seconds of sound. About 3 GB of memory. Linux zip
+    # at glibc 2.28; on Haiku HaikuPorts' Python, numpy and onnxruntime, CPU.
+    summary: "Splits a video's sound into the voice and the background (music and effects) with Meta's DeFormer, a music separator released in December 2026 that tells twelve kinds of instruments apart. Made for a graphics card: without one it is very slow, many times longer than the video plays, and suits short clips. Offline; a 184 MB model downloads on first use. Non-commercial use only."
+    tasks: [audio.separate]
+    compute: gpu_preferred
+    license: "GPL-3.0-or-later (add-on); CC BY-NC 4.0, non-commercial (DeFormer); MIT (ONNX Runtime); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release"
+
   - id: rnnoise
     repo: addon-rnnoise
     display_name: "RNNoise (offline speech cleanup)"
