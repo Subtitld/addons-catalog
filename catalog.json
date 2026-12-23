@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-23T17:51:05Z",
+  "generated": "2026-12-23T18:03:54Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -4056,6 +4056,55 @@
               "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.1/expressive-speech-26.12.1-windows-x86_64.zip",
               "size_bytes": 16419921,
               "sha256": "9d576160f40a894d9b51fe70027b6cefc340da770d59a2cee6210ff9b3e7b6be"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "velvetvoice",
+      "display_name": "VelvetVoice (offline, voice clone, English)",
+      "summary": "Offline English TTS in the speaker's own voice, cloned from a few seconds of the video with no transcript needed, or in 52 ready-made voices. Small and several times faster than real time on a CPU; the 278 MB model downloads on first use.",
+      "tasks": [
+        "tts.synthesize"
+      ],
+      "languages": [
+        "en"
+      ],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "Apache-2.0 (add-on, VelvetVoice code); MIT (pocket-tts binary); CC-BY-4.0 (weights, library voices); built-in voices CC0 or CC-BY-4.0",
+      "homepage": "https://github.com/Subtitld/addon-velvetvoice",
+      "latest_version": "26.12.1",
+      "releases": [
+        {
+          "version": "26.12.1",
+          "min_subtitld": "0.6.0",
+          "changelog": "First release: offline English text-to-speech with VelvetVoice, on Linux, macOS (Apple silicon), Windows and Haiku.\n\n- Speaks at 24 kHz in the speaker's own voice, cloned from a few seconds of the video with no transcript needed, or in one of 52 ready-made voices: 23 built-in ones and 29 from VelvetVoice's library of described voices.\n- Runs on the CPU, several times faster than real time, on Kyutai's standalone pocket-tts program: no torch, no GPU.\n- The model downloads on the first line, 278 MB, or 151 MB for the mini model, and is converted on the machine. After that it works offline.\n\nNot included: VelvetVoice's 48 kHz enhancer, voices from a free text description, and the neural text normalizer.\n\nOnly clone a voice with the speaker's consent.",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-velvetvoice/releases/download/v26.12.1/velvetvoice-26.12.1-haiku-x86_64.zip",
+              "size_bytes": 13085621,
+              "sha256": "d7e9c650c6e8b8e830ea8e1d2579b29375afed1265af225ef30b96718a10e560"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-velvetvoice/releases/download/v26.12.1/velvetvoice-26.12.1-linux-x86_64.zip",
+              "size_bytes": 30687593,
+              "sha256": "eae186b1514482ce0015746881eec02c2755956f002366266a7b0e2fee8fbf83"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-velvetvoice/releases/download/v26.12.1/velvetvoice-26.12.1-macos-arm64.zip",
+              "size_bytes": 27268898,
+              "sha256": "78e1de8a2ac1f9521613474327e022b9a2a6552f2b8311f2fc8279918dd8dfdd"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-velvetvoice/releases/download/v26.12.1/velvetvoice-26.12.1-windows-x86_64.zip",
+              "size_bytes": 21819415,
+              "sha256": "00007d8682b66cae32a7a1b6f38a00ce74a7d9e3c2e1883ec33b07640ef71b29"
             }
           ]
         }
