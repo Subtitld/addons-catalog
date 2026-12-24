@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-24T05:47:54Z",
+  "generated": "2026-12-24T12:09:29Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -4176,7 +4176,7 @@
     },
     {
       "id": "expressive-speech",
-      "display_name": "Expressive Speech (offline, voice clone, 100+ languages)",
+      "display_name": "Expressive Speech (offline, voice clone, 102 languages, non-commercial)",
       "summary": "Expressive speech in over 100 languages at 24 kHz, in the speaker's own voice cloned from the video or in one of eight preset voices. Built with Higgs TTS 3 licensed from Boson AI USA, Inc.: free for non-commercial use, and for creators who credit it. The 5.1 GB model downloads on first use, needs about 8 GB of memory, and is slow on a CPU.",
       "tasks": [
         "tts.synthesize"
