@@ -1104,7 +1104,7 @@ addons:
 
   - id: expressive-speech
     repo: addon-expressive-speech
-    display_name: "Expressive Speech (offline, voice clone, 100+ languages)"
+    display_name: "Expressive Speech (offline, voice clone, 102 languages, non-commercial)"
     # Boson AI's Higgs TTS 3 (Higgs Audio v3 TTS 4B) as audio.cpp's 8-bit GGUF,
     # run by audio.cpp v0.9.9 through its C API with ctypes; one patch (a
     # per-frame callback for progress and cancel). The model's licence forbids
