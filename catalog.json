@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-24T12:09:29Z",
+  "generated": "2026-12-24T13:02:27Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -4291,36 +4291,36 @@
       ],
       "license": "Apache-2.0 (add-on, audio.cpp); Boson Higgs TTS 3 Research and Non-Commercial License (model and preset voices); MIT (ggml, cJSON, libyaml, utf8proc, llama.cpp's tokenizer)",
       "homepage": "https://github.com/Subtitld/addon-expressive-speech",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "0.6.0",
-          "changelog": "First release: expressive speech in over 100 languages, offline.\n\n- Speaks in the speaker's own voice, cloned from the video, with or without a transcript of the clip, or in one of eight preset voices: four English, two Spanish, two Mandarin.\n- Tags in the text, such as `<|emotion:elation|>`, change how a line is spoken.\n- For Linux, Windows, macOS (Apple Silicon) and Haiku.\n- The 5.1 GB model downloads on first use. It needs about 8 GB of memory, and on a CPU takes about 4 to 10 seconds for each second of speech.\n\nBuilt with Higgs TTS 3. Derived from Higgs TTS 3, licensed from Boson AI USA, Inc. The model is free for non-commercial use, and for creators under its Creator Use Grant, which asks for credit; the licence is in the archive.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-expressive-speech/commits/v26.12.1",
+          "changelog": "The add-on's name now gives its exact number of languages, 102, and says that the model is for non-commercial use. Nothing else changed: the voices, the settings and the downloaded model stay as they were.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-expressive-speech/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
               "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.1/expressive-speech-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 12735705,
-              "sha256": "460e121679d0bf31c4165755592e8ffc480e6a669cc8e021f56d9176386b8be7"
+              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.2/expressive-speech-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 12735709,
+              "sha256": "6ff02bd1eff9e8775aa4fc0dc0bdcd8bf6146270590d37c6d583bdf7947c0447"
             },
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.1/expressive-speech-26.12.1-linux-x86_64.zip",
-              "size_bytes": 20698183,
-              "sha256": "d63e5cd6ab7e4cd0300d73110bd1d1866b334a046bf7baf03451c235404167f6"
+              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.2/expressive-speech-26.12.2-linux-x86_64.zip",
+              "size_bytes": 20697301,
+              "sha256": "34d1e44f902051d370c34e79e36cf8f22b2650bba35481f0db5fc6c2901a12da"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.1/expressive-speech-26.12.1-macos-arm64.zip",
-              "size_bytes": 18856562,
-              "sha256": "ac4a4725f2a2832d493a6a4d43eb5b695e180c9e67390d87dcaf58c4a0a40d81"
+              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.2/expressive-speech-26.12.2-macos-arm64.zip",
+              "size_bytes": 18858370,
+              "sha256": "74dcd0f313bbac6ad1c33e636594f927448c8245c1ef1a503e6647770344b805"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.1/expressive-speech-26.12.1-windows-x86_64.zip",
-              "size_bytes": 16419921,
-              "sha256": "9d576160f40a894d9b51fe70027b6cefc340da770d59a2cee6210ff9b3e7b6be"
+              "url": "https://github.com/Subtitld/addon-expressive-speech/releases/download/v26.12.2/expressive-speech-26.12.2-windows-x86_64.zip",
+              "size_bytes": 16419589,
+              "sha256": "44ae893a1445f3fede35bdf7ef40fd72d1d8a7d83f8ae5f412a605bb2160482f"
             }
           ]
         }
