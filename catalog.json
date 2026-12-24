@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-24T13:40:22Z",
+  "generated": "2026-12-24T14:38:22Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -1579,36 +1579,36 @@
       "accelerators": [],
       "license": "Apache-2.0 (add-on, Hy-MT3 weights); MIT (llama.cpp and ggml)",
       "homepage": "https://github.com/Subtitld/addon-hy-mt3",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "0.6.0",
-          "changelog": "First release: offline subtitle translation between 102 languages with Tencent's Hy-MT3 translation models, on the CPU.\n\n- Pick **Hy-MT3** in the Translation panel's engine list. Nothing leaves your computer once the model is downloaded.\n- It follows the project's glossary, and reads the subtitles before and after each line for context.\n- Three models, chosen in the add-on's settings: 1.8B 4-bit (the default, 1.35 GB download, about 2 GB of memory), 1.8B 8-bit (1.91 GB), and 7B 4-bit (5.15 GB, about 6 GB of memory, slower). The model downloads the first time it is needed.\n- Linux (glibc 2.28 or newer), macOS (Apple silicon), Windows and Haiku. The Haiku archive runs on HaikuPorts' Python 3.14, which Subtitld offers to install.\n\nTested with the default model on all four platforms. The 8-bit and 7B models have not been tested yet; they run on the same code.\n\nThe add-on and the Hy-MT3 weights are Apache-2.0; llama.cpp is MIT. Each archive carries the licences in `THIRD_PARTY_LICENSES/`.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-hy-mt3/commits/v26.12.1",
+          "changelog": "Memory no longer grows while translating: the engine kept every line it had translated, about 6 MB each, up to 8 GB on a long film. With the 1.8B model it now stays at about 2 GB.\n\nThe translations are the same, and the model does not download again.\n\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-hy-mt3/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
               "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.1/hy-mt3-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 16445874,
-              "sha256": "ed9791150b9315f0f84e9d00223f49f0c83f21a29795c8ee5c5ffd84cbe835e8"
+              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.2/hy-mt3-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 16445958,
+              "sha256": "410ccb452b32e820575ca3f9a08b4fe9d10c908d88ca1313da3160bf6abe3275"
             },
             {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.1/hy-mt3-26.12.1-linux-x86_64.zip",
-              "size_bytes": 24213333,
-              "sha256": "f07c12161d3312693969ec9271252661abf7ecbe931bf2a727db702519e26204"
+              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.2/hy-mt3-26.12.2-linux-x86_64.zip",
+              "size_bytes": 24213166,
+              "sha256": "aeadc20a91247b9b839062df4e445fa22a5354e48430d13e033bd196ced4bba7"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.1/hy-mt3-26.12.1-macos-arm64.zip",
-              "size_bytes": 21054674,
-              "sha256": "ff9ee319fdd47dcf8170c726c3479ce4492fc8d34bd2c40fb320d5526eeae237"
+              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.2/hy-mt3-26.12.2-macos-arm64.zip",
+              "size_bytes": 21055445,
+              "sha256": "f34a767e867203ed642b461147d3036f1675cd28965b555f9d8712ab0ca78d1c"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.1/hy-mt3-26.12.1-windows-x86_64.zip",
-              "size_bytes": 19329401,
-              "sha256": "fdc46d9c597c090effdee33aadc7e2c8cbd876dcd1fd9bbbb441bf7090c1ed17"
+              "url": "https://github.com/Subtitld/addon-hy-mt3/releases/download/v26.12.2/hy-mt3-26.12.2-windows-x86_64.zip",
+              "size_bytes": 19331853,
+              "sha256": "aa88d45db214bee32a67d84a228ebeb961784516f8d86a7d60511b35fffc0b45"
             }
           ]
         }
