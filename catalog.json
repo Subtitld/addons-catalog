@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-25T20:44:24Z",
+  "generated": "2026-12-25T20:50:09Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -3998,36 +3998,30 @@
       "accelerators": [],
       "license": "GPL-3.0-or-later (add-on); Apache-2.0 (OpenCV); BSD-3-Clause (NumPy), the Linux zip carries numpy's LGPL libquadmath, source attached to the release",
       "homepage": "https://github.com/Subtitld/addon-opencv-inpaint",
-      "latest_version": "26.12.1",
+      "latest_version": "26.12.2",
       "releases": [
         {
-          "version": "26.12.1",
+          "version": "26.12.2",
           "min_subtitld": "27.01",
-          "changelog": "Takes burned-in subtitles, a logo, a watermark or a small thing out of the video. Give a\nvideo layer the \"Remove, fast\" effect, put its selection over what should go (key it\nwhere the thing moves, or give the layer a mask) and OpenCV's inpainting fills the hole\nfrom its edge, in milliseconds a frame. Can take only the light or dark letters of a\ncaption. Needs Subtitld 27.01 or later.\n\nNo model; nothing is downloaded. Best for thin things: a wide area comes out smudged,\nwhere the LaMa and ProPainter add-ons rebuild it.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`opencv-inpaint-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`opencv-inpaint-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-opencv-inpaint/commits/v26.12.1",
+          "changelog": "Takes burned-in subtitles, a logo, a watermark or a small thing out of the video. Give a\nvideo layer the \"Remove, fast\" effect, put its selection over what should go (key it\nwhere the thing moves, or give the layer a mask) and OpenCV's inpainting fills the hole\nfrom its edge, in milliseconds a frame. Can take only the light or dark letters of a\ncaption. Needs Subtitld 27.01 or later.\n\nNo model; nothing is downloaded. Best for thin things: a wide area comes out smudged,\nwhere the LaMa and ProPainter add-ons rebuild it.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`opencv-inpaint-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`opencv-inpaint-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-opencv-inpaint/compare/v26.12.1...v26.12.2",
           "downloads": [
             {
-              "platform": "haiku",
-              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.1/opencv-inpaint-26.12.1-haiku-x86_64.zip",
-              "size_bytes": 7902075,
-              "sha256": "d0f0e0ca7f88258251f3faca71f9c07ee68404bb05a2f63ef35052e5dd68f932"
-            },
-            {
               "platform": "linux",
-              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.1/opencv-inpaint-26.12.1-linux-x86_64.zip",
-              "size_bytes": 39811991,
-              "sha256": "92291e64cf0ec8b73d62b87d79e480a04570b3461c6f5e19645a5b2b6cfae12a"
+              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.2/opencv-inpaint-26.12.2-linux-x86_64.zip",
+              "size_bytes": 39814157,
+              "sha256": "a5481d89687975277a967ee28574aec616f7b6577a0a2528a012120c623ba783"
             },
             {
               "platform": "macos",
-              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.1/opencv-inpaint-26.12.1-macos-arm64.zip",
-              "size_bytes": 24287603,
-              "sha256": "7bb9834afea9a72e5688d0634e27e43023c88effebc23f9b88bcb526499f4ad2"
+              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.2/opencv-inpaint-26.12.2-macos-arm64.zip",
+              "size_bytes": 24289095,
+              "sha256": "034ba97cfe07cf0dcc0791de2c56c57cd641d76c9927ac7e3579e45cfbccd761"
             },
             {
               "platform": "windows",
-              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.1/opencv-inpaint-26.12.1-windows-x86_64.zip",
-              "size_bytes": 26115535,
-              "sha256": "1bb677d5e48a22e7b1eede20bbba7cc3a61fc78a383d76dd8e5c2aeaff62b093"
+              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.2/opencv-inpaint-26.12.2-windows-x86_64.zip",
+              "size_bytes": 26115979,
+              "sha256": "ee6c10f42c0b1b2adb5c9bdb709f480c8c19f2c12febef6a57b5d9b965af411c"
             }
           ]
         }
