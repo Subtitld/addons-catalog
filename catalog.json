@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-25T20:50:09Z",
+  "generated": "2026-12-25T20:55:11Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -4005,6 +4005,12 @@
           "min_subtitld": "27.01",
           "changelog": "Takes burned-in subtitles, a logo, a watermark or a small thing out of the video. Give a\nvideo layer the \"Remove, fast\" effect, put its selection over what should go (key it\nwhere the thing moves, or give the layer a mask) and OpenCV's inpainting fills the hole\nfrom its edge, in milliseconds a frame. Can take only the light or dark letters of a\ncaption. Needs Subtitld 27.01 or later.\n\nNo model; nothing is downloaded. Best for thin things: a wide area comes out smudged,\nwhere the LaMa and ProPainter add-ons rebuild it.\n\nLinux, macOS and Windows from this workflow; the Haiku archive is built on Haiku and\nattached by hand (tools/build_haiku.py).\n\nThe add-on is GPL-3.0-or-later. Each archive carries `THIRD_PARTY_LICENSES/` with\nthe licence of everything frozen into it (OpenCV, built from source with only the\nmodules used, and numpy). The complete corresponding source is\n`opencv-inpaint-<version>-source.tar.gz` in this release. The Linux archive also\ncarries libquadmath (LGPL-2.1, with numpy); its source is\n`opencv-inpaint-<version>-libquadmath-source.tar.gz`.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-opencv-inpaint/compare/v26.12.1...v26.12.2",
           "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.2/opencv-inpaint-26.12.2-haiku-x86_64.zip",
+              "size_bytes": 7902413,
+              "sha256": "ff5d06ac0243c872c9080af5bc33ed3c4024c0eb478f2026ae79d96ff40be8ca"
+            },
             {
               "platform": "linux",
               "url": "https://github.com/Subtitld/addon-opencv-inpaint/releases/download/v26.12.2/opencv-inpaint-26.12.2-linux-x86_64.zip",
