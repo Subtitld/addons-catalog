@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2027-01-02T03:12:19Z",
+  "generated": "2027-01-02T03:26:23Z",
   "min_subtitld": "0.6.0",
   "addons": [
     {
@@ -4370,6 +4370,54 @@
               "url": "https://github.com/Subtitld/addon-velvetvoice/releases/download/v26.12.1/velvetvoice-26.12.1-windows-x86_64.zip",
               "size_bytes": 21819415,
               "sha256": "00007d8682b66cae32a7a1b6f38a00ce74a7d9e3c2e1883ec33b07640ef71b29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "display_name": "Camera recording",
+      "summary": "Records you with your camera while the video plays, for comments or a sign language interpretation, and lays the recording over the video as a video layer. On Haiku it needs a version newer than R1/beta6.",
+      "tasks": [
+        "camera.record",
+        "camera.list"
+      ],
+      "languages": [],
+      "compute": "cpu",
+      "accelerators": [],
+      "license": "Apache-2.0 (add-on); BSD-3-Clause (PyAV); GPL-3.0-or-later (its FFmpeg, with x264 and x265; Linux, macOS and Windows archives), source attached to the release",
+      "homepage": "https://github.com/Subtitld/addon-camera",
+      "latest_version": "27.01.1",
+      "releases": [
+        {
+          "version": "27.01.1",
+          "min_subtitld": "27.01",
+          "changelog": "Records you with your camera while the video plays, for a comment or a sign language\ninterpretation, and lays the recording over the video as a video layer. Needs\nSubtitld 27.01 or later.\n\nLinux, macOS, Windows and Haiku. On Haiku the add-on reads standard USB webcams itself,\nat up to 1280x720, and needs a version of Haiku newer than R1/beta6, whose USB driver\nhas a fault that stops cameras; there, the add-on says so. Python and ffmpeg come from\nHaikuPorts; Subtitld offers to install them.\n\nThe add-on is Apache-2.0. The Linux, macOS and Windows archives carry PyAV with an\nFFmpeg built with x264 and x265, under the GPL; `THIRD_PARTY_LICENSES/` in each has\nevery licence, and `camera-<version>-ffmpeg-source.tar` the complete source.\n\n\n**Full Changelog**: https://github.com/Subtitld/addon-camera/commits/v27.01.1",
+          "downloads": [
+            {
+              "platform": "haiku",
+              "url": "https://github.com/Subtitld/addon-camera/releases/download/v27.01.1/camera-27.01.1-haiku-x86_64.zip",
+              "size_bytes": 27913,
+              "sha256": "c333a46333b9382cf2b80d3996ec7a8dbd89c36e7b644f0a08aaa60f9df241fc"
+            },
+            {
+              "platform": "linux",
+              "url": "https://github.com/Subtitld/addon-camera/releases/download/v27.01.1/camera-27.01.1-linux-x86_64.zip",
+              "size_bytes": 68168375,
+              "sha256": "299c1b42b95a31e1ec7b26f4824d318b6090df2fbc0b76926f6174e29485a625"
+            },
+            {
+              "platform": "macos",
+              "url": "https://github.com/Subtitld/addon-camera/releases/download/v27.01.1/camera-27.01.1-macos-arm64.zip",
+              "size_bytes": 54987433,
+              "sha256": "cd7848fe246924146b59d5e5e877fcee600093c12ce9ee03272506a4ef9649e6"
+            },
+            {
+              "platform": "windows",
+              "url": "https://github.com/Subtitld/addon-camera/releases/download/v27.01.1/camera-27.01.1-windows-x86_64.zip",
+              "size_bytes": 39087578,
+              "sha256": "7e9611a290a977d138fdbbf5bbb122259164bccade535eb3abf58b287a5576c3"
             }
           ]
         }
