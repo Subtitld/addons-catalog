@@ -1140,3 +1140,20 @@ addons:
     compute: cpu
     languages: [en]
     license: "Apache-2.0 (add-on, VelvetVoice code); MIT (pocket-tts binary); CC-BY-4.0 (weights, library voices); built-in voices CC0 or CC-BY-4.0"
+
+  - id: camera
+    repo: addon-camera
+    display_name: "Camera recording"
+    # Serves camera.list and camera.record (Subtitld/subtitld#151, 27.01):
+    # films while the video plays, from camera.begin to camera.stop, and hands
+    # back an H.264 file (MPEG-4 on Haiku) for a video layer. PyAV on Linux, macOS and Windows
+    # (V4L2, AVFoundation, DirectShow); its wheel's FFmpeg has x264 and x265,
+    # so those archives are GPL as a whole, source attached to the release. On
+    # Haiku it reads USB Video Class webcams itself through usb_raw, JPEG, up
+    # to 1280x720, and HaikuPorts' ffmpeg writes the file; R1/beta6's USB
+    # driver is too faulty for it, and the add-on says so.
+    summary: "Records you with your camera while the video plays, for comments or a sign language interpretation, and lays the recording over the video as a video layer. On Haiku it needs a version newer than R1/beta6."
+    tasks: [camera.record, camera.list]
+    compute: cpu
+    license: "Apache-2.0 (add-on); BSD-3-Clause (PyAV); GPL-3.0-or-later (its FFmpeg, with x264 and x265; Linux, macOS and Windows archives), source attached to the release"
+    min_subtitld: "27.01"
